@@ -1,0 +1,1920 @@
+gemma-3-12b-it.jsonl,4,none,6,accept,accept
+gemma-3-12b-it.jsonl,4,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,4,none,7,accept,accept
+gemma-3-12b-it.jsonl,4,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,12,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,12,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,12,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,12,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,16,none,6,accept,review
+gemma-3-12b-it.jsonl,16,none_gate,6,,review
+gemma-3-12b-it.jsonl,16,none,7,accept,accept
+gemma-3-12b-it.jsonl,16,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,23,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 141}","{""area"": ""Málaga"", ""unit"": 141}"
+gemma-3-12b-it.jsonl,23,recover_gate,6,,"{""area"": ""Málaga"", ""unit"": 141}"
+gemma-3-12b-it.jsonl,23,recover,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+gemma-3-12b-it.jsonl,23,recover_gate,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+gemma-3-12b-it.jsonl,39,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 328}","{""unit"": 328, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,39,dirty_gate,6,,"{""unit"": 328, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,39,dirty,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+gemma-3-12b-it.jsonl,39,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+gemma-3-12b-it.jsonl,77,none,6,"37,075",37_075
+gemma-3-12b-it.jsonl,77,none_gate,6,,37_075
+gemma-3-12b-it.jsonl,77,none,7,579,579
+gemma-3-12b-it.jsonl,77,none_gate,7,579,579
+gemma-3-12b-it.jsonl,68,none,6,"88,623",88_623
+gemma-3-12b-it.jsonl,68,none_gate,6,,88_623
+gemma-3-12b-it.jsonl,68,none,7,827,827
+gemma-3-12b-it.jsonl,68,none_gate,7,827,827
+gemma-3-12b-it.jsonl,7,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,7,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,7,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,7,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,47,recover,6,accept,accept
+gemma-3-12b-it.jsonl,47,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,47,recover,7,accept,accept
+gemma-3-12b-it.jsonl,47,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,62,dirty,6,"13,447","13,447"
+gemma-3-12b-it.jsonl,62,dirty_gate,6,"13,447","13,447"
+gemma-3-12b-it.jsonl,62,dirty,7,845,845
+gemma-3-12b-it.jsonl,62,dirty_gate,7,845,845
+gemma-3-12b-it.jsonl,29,none,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+gemma-3-12b-it.jsonl,29,none_gate,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+gemma-3-12b-it.jsonl,29,none,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+gemma-3-12b-it.jsonl,29,none_gate,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+gemma-3-12b-it.jsonl,47,none,6,accept,accept
+gemma-3-12b-it.jsonl,47,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,47,none,7,accept,accept
+gemma-3-12b-it.jsonl,47,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,38,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+gemma-3-12b-it.jsonl,38,none_gate,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+gemma-3-12b-it.jsonl,38,none,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+gemma-3-12b-it.jsonl,38,none_gate,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+gemma-3-12b-it.jsonl,21,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+gemma-3-12b-it.jsonl,21,recover_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+gemma-3-12b-it.jsonl,21,recover,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+gemma-3-12b-it.jsonl,21,recover_gate,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+gemma-3-12b-it.jsonl,3,recover,6,accept,accept
+gemma-3-12b-it.jsonl,3,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,3,recover,7,accept,accept
+gemma-3-12b-it.jsonl,3,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,20,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 170}","{""area"": ""Málaga"", ""unit"": 170}"
+gemma-3-12b-it.jsonl,20,dirty_gate,6,,"{""area"": ""Málaga"", ""unit"": 170}"
+gemma-3-12b-it.jsonl,20,dirty,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+gemma-3-12b-it.jsonl,20,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+gemma-3-12b-it.jsonl,72,recover,6,"70,258","70,258"
+gemma-3-12b-it.jsonl,72,recover_gate,6,"70,258","70,258"
+gemma-3-12b-it.jsonl,72,recover,7,667,667
+gemma-3-12b-it.jsonl,72,recover_gate,7,667,667
+gemma-3-12b-it.jsonl,0,none,6,accept,accept
+gemma-3-12b-it.jsonl,0,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,0,none,7,accept,accept
+gemma-3-12b-it.jsonl,0,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,26,dirty,6,"{""area"": ""Z\u00fcrich"", ""unit"": 633}","{""area"": ""Zürich"", ""unit"": 633}"
+gemma-3-12b-it.jsonl,26,dirty_gate,6,,"{""area"": ""Zürich"", ""unit"": 633}"
+gemma-3-12b-it.jsonl,26,dirty,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+gemma-3-12b-it.jsonl,26,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+gemma-3-12b-it.jsonl,29,recover,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+gemma-3-12b-it.jsonl,29,recover_gate,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+gemma-3-12b-it.jsonl,29,recover,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+gemma-3-12b-it.jsonl,29,recover_gate,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+gemma-3-12b-it.jsonl,34,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 421}","{""area"": ""Québec"", ""unit"": 421}"
+gemma-3-12b-it.jsonl,34,none_gate,6,,"{""area"": ""Québec"", ""unit"": 421}"
+gemma-3-12b-it.jsonl,34,none,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+gemma-3-12b-it.jsonl,34,none_gate,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+gemma-3-12b-it.jsonl,57,recover,6,accept,accept
+gemma-3-12b-it.jsonl,57,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,57,recover,7,accept,accept
+gemma-3-12b-it.jsonl,57,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,51,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,51,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,51,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,51,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,78,dirty,6,"13,078",13_078
+gemma-3-12b-it.jsonl,78,dirty_gate,6,,13_078
+gemma-3-12b-it.jsonl,78,dirty,7,224,224
+gemma-3-12b-it.jsonl,78,dirty_gate,7,224,224
+gemma-3-12b-it.jsonl,53,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,53,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,53,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,53,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,58,dirty,6,review,accept
+gemma-3-12b-it.jsonl,58,dirty_gate,6,,accept
+gemma-3-12b-it.jsonl,58,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,58,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,71,dirty,6,"78,649",78_649
+gemma-3-12b-it.jsonl,71,dirty_gate,6,,78_649
+gemma-3-12b-it.jsonl,71,dirty,7,679,679
+gemma-3-12b-it.jsonl,71,dirty_gate,7,679,679
+gemma-3-12b-it.jsonl,74,recover,6,"77,773",77_773
+gemma-3-12b-it.jsonl,74,recover_gate,6,,77_773
+gemma-3-12b-it.jsonl,74,recover,7,723,723
+gemma-3-12b-it.jsonl,74,recover_gate,7,723,723
+gemma-3-12b-it.jsonl,49,dirty,6,review,review
+gemma-3-12b-it.jsonl,49,dirty_gate,6,review,review
+gemma-3-12b-it.jsonl,49,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,49,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,9,recover,6,accept,review
+gemma-3-12b-it.jsonl,9,recover_gate,6,,review
+gemma-3-12b-it.jsonl,9,recover,7,accept,accept
+gemma-3-12b-it.jsonl,9,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,32,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 605}","{""unit"": 605, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,32,none_gate,6,,"{""unit"": 605, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,32,none,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+gemma-3-12b-it.jsonl,32,none_gate,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+gemma-3-12b-it.jsonl,66,none,6,"50,734",50_734
+gemma-3-12b-it.jsonl,66,none_gate,6,,50_734
+gemma-3-12b-it.jsonl,66,none,7,603,603
+gemma-3-12b-it.jsonl,66,none_gate,7,603,603
+gemma-3-12b-it.jsonl,56,recover,6,review,accept
+gemma-3-12b-it.jsonl,56,recover_gate,6,,accept
+gemma-3-12b-it.jsonl,56,recover,7,review,review
+gemma-3-12b-it.jsonl,56,recover_gate,7,review,review
+gemma-3-12b-it.jsonl,19,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,19,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,19,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,19,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,25,none,6,"{""area"": ""Z\u00fcrich"", ""unit"": 126}","{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+gemma-3-12b-it.jsonl,25,none_gate,6,,"{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+gemma-3-12b-it.jsonl,25,none,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+gemma-3-12b-it.jsonl,25,none_gate,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+gemma-3-12b-it.jsonl,10,none,6,accept,review
+gemma-3-12b-it.jsonl,10,none_gate,6,,review
+gemma-3-12b-it.jsonl,10,none,7,accept,accept
+gemma-3-12b-it.jsonl,10,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,40,none,6,review,review
+gemma-3-12b-it.jsonl,40,none_gate,6,review,review
+gemma-3-12b-it.jsonl,40,none,7,accept,accept
+gemma-3-12b-it.jsonl,40,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,37,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+gemma-3-12b-it.jsonl,37,recover_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+gemma-3-12b-it.jsonl,37,recover,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+gemma-3-12b-it.jsonl,37,recover_gate,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+gemma-3-12b-it.jsonl,60,recover,6,"64,206","64,206"
+gemma-3-12b-it.jsonl,60,recover_gate,6,"64,206","64,206"
+gemma-3-12b-it.jsonl,60,recover,7,413,413
+gemma-3-12b-it.jsonl,60,recover_gate,7,413,413
+gemma-3-12b-it.jsonl,49,recover,6,review,review
+gemma-3-12b-it.jsonl,49,recover_gate,6,review,review
+gemma-3-12b-it.jsonl,49,recover,7,accept,accept
+gemma-3-12b-it.jsonl,49,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,75,recover,6,"91,718","91,718"
+gemma-3-12b-it.jsonl,75,recover_gate,6,"91,718","91,718"
+gemma-3-12b-it.jsonl,75,recover,7,896,896
+gemma-3-12b-it.jsonl,75,recover_gate,7,896,896
+gemma-3-12b-it.jsonl,78,recover,6,"13,078",13_078
+gemma-3-12b-it.jsonl,78,recover_gate,6,,13_078
+gemma-3-12b-it.jsonl,78,recover,7,224,224
+gemma-3-12b-it.jsonl,78,recover_gate,7,224,224
+gemma-3-12b-it.jsonl,57,none,6,accept,accept
+gemma-3-12b-it.jsonl,57,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,57,none,7,accept,accept
+gemma-3-12b-it.jsonl,57,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,44,recover,6,review,review
+gemma-3-12b-it.jsonl,44,recover_gate,6,review,review
+gemma-3-12b-it.jsonl,44,recover,7,accept,accept
+gemma-3-12b-it.jsonl,44,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,69,dirty,6,"6,027",6_027
+gemma-3-12b-it.jsonl,69,dirty_gate,6,,6_027
+gemma-3-12b-it.jsonl,69,dirty,7,846,846
+gemma-3-12b-it.jsonl,69,dirty_gate,7,846,846
+gemma-3-12b-it.jsonl,34,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 421}","{""area"": ""Québec"", ""unit"": 421}"
+gemma-3-12b-it.jsonl,34,recover_gate,6,,"{""area"": ""Québec"", ""unit"": 421}"
+gemma-3-12b-it.jsonl,34,recover,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+gemma-3-12b-it.jsonl,34,recover_gate,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+gemma-3-12b-it.jsonl,7,recover,6,accept,accept
+gemma-3-12b-it.jsonl,7,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,7,recover,7,accept,accept
+gemma-3-12b-it.jsonl,7,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,52,dirty,6,review,review
+gemma-3-12b-it.jsonl,52,dirty_gate,6,review,review
+gemma-3-12b-it.jsonl,52,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,52,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,20,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 170}","{""area"": ""Málaga"", ""unit"": 170}"
+gemma-3-12b-it.jsonl,20,none_gate,6,,"{""area"": ""Málaga"", ""unit"": 170}"
+gemma-3-12b-it.jsonl,20,none,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+gemma-3-12b-it.jsonl,20,none_gate,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+gemma-3-12b-it.jsonl,32,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 605}","{""unit"": 605, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,32,dirty_gate,6,,"{""unit"": 605, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,32,dirty,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+gemma-3-12b-it.jsonl,32,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+gemma-3-12b-it.jsonl,70,dirty,6,"84,992",84_992
+gemma-3-12b-it.jsonl,70,dirty_gate,6,,84_992
+gemma-3-12b-it.jsonl,70,dirty,7,895,895
+gemma-3-12b-it.jsonl,70,dirty_gate,7,895,895
+gemma-3-12b-it.jsonl,50,none,6,review,review
+gemma-3-12b-it.jsonl,50,none_gate,6,review,review
+gemma-3-12b-it.jsonl,50,none,7,accept,accept
+gemma-3-12b-it.jsonl,50,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,21,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+gemma-3-12b-it.jsonl,21,dirty_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+gemma-3-12b-it.jsonl,21,dirty,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+gemma-3-12b-it.jsonl,21,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+gemma-3-12b-it.jsonl,77,dirty,6,"37,075",37_075
+gemma-3-12b-it.jsonl,77,dirty_gate,6,,37_075
+gemma-3-12b-it.jsonl,77,dirty,7,579,579
+gemma-3-12b-it.jsonl,77,dirty_gate,7,579,579
+gemma-3-12b-it.jsonl,26,none,6,"{""area"": ""Z\u00fcrich"", ""unit"": 633}","{""area"": ""Zürich"", ""unit"": 633}"
+gemma-3-12b-it.jsonl,26,none_gate,6,,"{""area"": ""Zürich"", ""unit"": 633}"
+gemma-3-12b-it.jsonl,26,none,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+gemma-3-12b-it.jsonl,26,none_gate,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+gemma-3-12b-it.jsonl,1,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,1,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,1,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,1,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,76,dirty,6,"54,464","54,464"
+gemma-3-12b-it.jsonl,76,dirty_gate,6,"54,464","54,464"
+gemma-3-12b-it.jsonl,76,dirty,7,717,717
+gemma-3-12b-it.jsonl,76,dirty_gate,7,717,717
+gemma-3-12b-it.jsonl,48,recover,6,review,review
+gemma-3-12b-it.jsonl,48,recover_gate,6,,review
+gemma-3-12b-it.jsonl,48,recover,7,accept,accept
+gemma-3-12b-it.jsonl,48,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,65,none,6,"67,466","67,466"
+gemma-3-12b-it.jsonl,65,none_gate,6,"67,466","67,466"
+gemma-3-12b-it.jsonl,65,none,7,834,834
+gemma-3-12b-it.jsonl,65,none_gate,7,834,834
+gemma-3-12b-it.jsonl,67,none,6,"93,206","93,206"
+gemma-3-12b-it.jsonl,67,none_gate,6,"93,206","93,206"
+gemma-3-12b-it.jsonl,67,none,7,250,250
+gemma-3-12b-it.jsonl,67,none_gate,7,250,250
+gemma-3-12b-it.jsonl,18,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,18,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,18,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,18,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,70,none,6,"84,992",84_992
+gemma-3-12b-it.jsonl,70,none_gate,6,,84_992
+gemma-3-12b-it.jsonl,70,none,7,895,895
+gemma-3-12b-it.jsonl,70,none_gate,7,895,895
+gemma-3-12b-it.jsonl,36,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 580}","{""area"": ""Québec"", ""unit"": 580}"
+gemma-3-12b-it.jsonl,36,dirty_gate,6,,"{""area"": ""Québec"", ""unit"": 580}"
+gemma-3-12b-it.jsonl,36,dirty,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+gemma-3-12b-it.jsonl,36,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+gemma-3-12b-it.jsonl,42,none,6,review,accept
+gemma-3-12b-it.jsonl,42,none_gate,6,,accept
+gemma-3-12b-it.jsonl,42,none,7,accept,accept
+gemma-3-12b-it.jsonl,42,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,74,none,6,"77,773",77_773
+gemma-3-12b-it.jsonl,74,none_gate,6,,77_773
+gemma-3-12b-it.jsonl,74,none,7,723,723
+gemma-3-12b-it.jsonl,74,none_gate,7,723,723
+gemma-3-12b-it.jsonl,19,recover,6,accept,accept
+gemma-3-12b-it.jsonl,19,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,19,recover,7,accept,accept
+gemma-3-12b-it.jsonl,19,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,34,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 421}","{""area"": ""Québec"", ""unit"": 421}"
+gemma-3-12b-it.jsonl,34,dirty_gate,6,,"{""area"": ""Québec"", ""unit"": 421}"
+gemma-3-12b-it.jsonl,34,dirty,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+gemma-3-12b-it.jsonl,34,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+gemma-3-12b-it.jsonl,60,none,6,"64,206","64,206"
+gemma-3-12b-it.jsonl,60,none_gate,6,"64,206","64,206"
+gemma-3-12b-it.jsonl,60,none,7,413,413
+gemma-3-12b-it.jsonl,60,none_gate,7,413,413
+gemma-3-12b-it.jsonl,22,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 758}","{""unit"": 758, ""area"": ""Málaga""}"
+gemma-3-12b-it.jsonl,22,dirty_gate,6,,"{""unit"": 758, ""area"": ""Málaga""}"
+gemma-3-12b-it.jsonl,22,dirty,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+gemma-3-12b-it.jsonl,22,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+gemma-3-12b-it.jsonl,3,none,6,accept,accept
+gemma-3-12b-it.jsonl,3,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,3,none,7,accept,accept
+gemma-3-12b-it.jsonl,3,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,28,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 232}","{""unit"": 232, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,28,none_gate,6,,"{""unit"": 232, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,28,none,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+gemma-3-12b-it.jsonl,28,none_gate,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+gemma-3-12b-it.jsonl,50,dirty,6,review,review
+gemma-3-12b-it.jsonl,50,dirty_gate,6,review,review
+gemma-3-12b-it.jsonl,50,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,50,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,76,recover,6,"54,464","54,464"
+gemma-3-12b-it.jsonl,76,recover_gate,6,"54,464","54,464"
+gemma-3-12b-it.jsonl,76,recover,7,717,717
+gemma-3-12b-it.jsonl,76,recover_gate,7,717,717
+gemma-3-12b-it.jsonl,54,none,6,review,review
+gemma-3-12b-it.jsonl,54,none_gate,6,review,review
+gemma-3-12b-it.jsonl,54,none,7,accept,accept
+gemma-3-12b-it.jsonl,54,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,76,none,6,"54,464","54,464"
+gemma-3-12b-it.jsonl,76,none_gate,6,"54,464","54,464"
+gemma-3-12b-it.jsonl,76,none,7,717,717
+gemma-3-12b-it.jsonl,76,none_gate,7,717,717
+gemma-3-12b-it.jsonl,17,recover,6,accept,review
+gemma-3-12b-it.jsonl,17,recover_gate,6,,review
+gemma-3-12b-it.jsonl,17,recover,7,accept,accept
+gemma-3-12b-it.jsonl,17,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,51,recover,6,accept,accept
+gemma-3-12b-it.jsonl,51,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,51,recover,7,accept,accept
+gemma-3-12b-it.jsonl,51,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,50,recover,6,accept,review
+gemma-3-12b-it.jsonl,50,recover_gate,6,,review
+gemma-3-12b-it.jsonl,50,recover,7,accept,accept
+gemma-3-12b-it.jsonl,50,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,37,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+gemma-3-12b-it.jsonl,37,none_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+gemma-3-12b-it.jsonl,37,none,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+gemma-3-12b-it.jsonl,37,none_gate,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+gemma-3-12b-it.jsonl,8,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,8,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,8,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,8,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,66,dirty,6,"50,734",50_734
+gemma-3-12b-it.jsonl,66,dirty_gate,6,,50_734
+gemma-3-12b-it.jsonl,66,dirty,7,603,603
+gemma-3-12b-it.jsonl,66,dirty_gate,7,603,603
+gemma-3-12b-it.jsonl,2,none,6,accept,review
+gemma-3-12b-it.jsonl,2,none_gate,6,,review
+gemma-3-12b-it.jsonl,2,none,7,accept,accept
+gemma-3-12b-it.jsonl,2,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,5,recover,6,accept,accept
+gemma-3-12b-it.jsonl,5,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,5,recover,7,accept,accept
+gemma-3-12b-it.jsonl,5,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,55,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,55,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,55,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,55,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,36,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 580}","{""area"": ""Québec"", ""unit"": 580}"
+gemma-3-12b-it.jsonl,36,none_gate,6,,"{""area"": ""Québec"", ""unit"": 580}"
+gemma-3-12b-it.jsonl,36,none,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+gemma-3-12b-it.jsonl,36,none_gate,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+gemma-3-12b-it.jsonl,41,recover,6,accept,accept
+gemma-3-12b-it.jsonl,41,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,41,recover,7,accept,accept
+gemma-3-12b-it.jsonl,41,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,29,dirty,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+gemma-3-12b-it.jsonl,29,dirty_gate,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+gemma-3-12b-it.jsonl,29,dirty,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+gemma-3-12b-it.jsonl,29,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+gemma-3-12b-it.jsonl,36,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 580}","{""area"": ""Québec"", ""unit"": 580}"
+gemma-3-12b-it.jsonl,36,recover_gate,6,,"{""area"": ""Québec"", ""unit"": 580}"
+gemma-3-12b-it.jsonl,36,recover,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+gemma-3-12b-it.jsonl,36,recover_gate,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+gemma-3-12b-it.jsonl,45,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,45,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,45,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,45,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,61,recover,6,"55,897","55,897"
+gemma-3-12b-it.jsonl,61,recover_gate,6,"55,897","55,897"
+gemma-3-12b-it.jsonl,61,recover,7,578,578
+gemma-3-12b-it.jsonl,61,recover_gate,7,578,578
+gemma-3-12b-it.jsonl,59,dirty,6,review,review
+gemma-3-12b-it.jsonl,59,dirty_gate,6,review,review
+gemma-3-12b-it.jsonl,59,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,59,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,28,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 232}","{""unit"": 232, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,28,dirty_gate,6,,"{""unit"": 232, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,28,dirty,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+gemma-3-12b-it.jsonl,28,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+gemma-3-12b-it.jsonl,27,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 567}","{""unit"": 567, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,27,dirty_gate,6,,"{""unit"": 567, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,27,dirty,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+gemma-3-12b-it.jsonl,27,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+gemma-3-12b-it.jsonl,58,recover,6,accept,accept
+gemma-3-12b-it.jsonl,58,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,58,recover,7,accept,accept
+gemma-3-12b-it.jsonl,58,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,0,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,0,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,0,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,0,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,16,recover,6,accept,review
+gemma-3-12b-it.jsonl,16,recover_gate,6,,review
+gemma-3-12b-it.jsonl,16,recover,7,accept,accept
+gemma-3-12b-it.jsonl,16,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,48,none,6,review,review
+gemma-3-12b-it.jsonl,48,none_gate,6,,review
+gemma-3-12b-it.jsonl,48,none,7,accept,accept
+gemma-3-12b-it.jsonl,48,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,6,none,6,accept,accept
+gemma-3-12b-it.jsonl,6,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,6,none,7,accept,accept
+gemma-3-12b-it.jsonl,6,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,31,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 506}","{""unit"": 506, ""area"": ""成都""}"
+gemma-3-12b-it.jsonl,31,none_gate,6,,"{""unit"": 506, ""area"": ""成都""}"
+gemma-3-12b-it.jsonl,31,none,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+gemma-3-12b-it.jsonl,31,none_gate,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+gemma-3-12b-it.jsonl,14,none,6,accept,accept
+gemma-3-12b-it.jsonl,14,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,14,none,7,accept,accept
+gemma-3-12b-it.jsonl,14,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,14,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,14,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,14,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,14,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,40,dirty,6,review,review
+gemma-3-12b-it.jsonl,40,dirty_gate,6,review,review
+gemma-3-12b-it.jsonl,40,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,40,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,9,none,6,accept,review
+gemma-3-12b-it.jsonl,9,none_gate,6,,review
+gemma-3-12b-it.jsonl,9,none,7,accept,accept
+gemma-3-12b-it.jsonl,9,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,73,none,6,"24,443","24,443"
+gemma-3-12b-it.jsonl,73,none_gate,6,"24,443","24,443"
+gemma-3-12b-it.jsonl,73,none,7,401,401
+gemma-3-12b-it.jsonl,73,none_gate,7,401,401
+gemma-3-12b-it.jsonl,10,recover,6,accept,review
+gemma-3-12b-it.jsonl,10,recover_gate,6,,review
+gemma-3-12b-it.jsonl,10,recover,7,accept,accept
+gemma-3-12b-it.jsonl,10,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,13,none,6,accept,accept
+gemma-3-12b-it.jsonl,13,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,13,none,7,accept,accept
+gemma-3-12b-it.jsonl,13,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,6,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,6,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,6,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,6,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,11,recover,6,accept,accept
+gemma-3-12b-it.jsonl,11,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,11,recover,7,accept,accept
+gemma-3-12b-it.jsonl,11,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,30,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 786}","{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+gemma-3-12b-it.jsonl,30,none_gate,6,,"{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+gemma-3-12b-it.jsonl,30,none,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+gemma-3-12b-it.jsonl,30,none_gate,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+gemma-3-12b-it.jsonl,71,recover,6,"78,649",78_649
+gemma-3-12b-it.jsonl,71,recover_gate,6,,78_649
+gemma-3-12b-it.jsonl,71,recover,7,679,679
+gemma-3-12b-it.jsonl,71,recover_gate,7,679,679
+gemma-3-12b-it.jsonl,31,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 506}","{""unit"": 506, ""area"": ""成都""}"
+gemma-3-12b-it.jsonl,31,recover_gate,6,,"{""unit"": 506, ""area"": ""成都""}"
+gemma-3-12b-it.jsonl,31,recover,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+gemma-3-12b-it.jsonl,31,recover_gate,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+gemma-3-12b-it.jsonl,46,dirty,6,review,accept
+gemma-3-12b-it.jsonl,46,dirty_gate,6,,accept
+gemma-3-12b-it.jsonl,46,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,46,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,5,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,5,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,5,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,5,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,42,dirty,6,review,accept
+gemma-3-12b-it.jsonl,42,dirty_gate,6,,accept
+gemma-3-12b-it.jsonl,42,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,42,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,41,none,6,accept,accept
+gemma-3-12b-it.jsonl,41,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,41,none,7,accept,accept
+gemma-3-12b-it.jsonl,41,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,42,recover,6,review,accept
+gemma-3-12b-it.jsonl,42,recover_gate,6,,accept
+gemma-3-12b-it.jsonl,42,recover,7,accept,accept
+gemma-3-12b-it.jsonl,42,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,1,recover,6,accept,accept
+gemma-3-12b-it.jsonl,1,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,1,recover,7,accept,accept
+gemma-3-12b-it.jsonl,1,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,7,none,6,accept,accept
+gemma-3-12b-it.jsonl,7,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,7,none,7,accept,accept
+gemma-3-12b-it.jsonl,7,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,33,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 169}","{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+gemma-3-12b-it.jsonl,33,recover_gate,6,,"{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+gemma-3-12b-it.jsonl,33,recover,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+gemma-3-12b-it.jsonl,33,recover_gate,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+gemma-3-12b-it.jsonl,75,none,6,"91,718","91,718"
+gemma-3-12b-it.jsonl,75,none_gate,6,"91,718","91,718"
+gemma-3-12b-it.jsonl,75,none,7,896,896
+gemma-3-12b-it.jsonl,75,none_gate,7,896,896
+gemma-3-12b-it.jsonl,56,dirty,6,review,accept
+gemma-3-12b-it.jsonl,56,dirty_gate,6,,accept
+gemma-3-12b-it.jsonl,56,dirty,7,review,review
+gemma-3-12b-it.jsonl,56,dirty_gate,7,review,review
+gemma-3-12b-it.jsonl,52,none,6,review,review
+gemma-3-12b-it.jsonl,52,none_gate,6,review,review
+gemma-3-12b-it.jsonl,52,none,7,accept,accept
+gemma-3-12b-it.jsonl,52,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,33,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 169}","{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+gemma-3-12b-it.jsonl,33,dirty_gate,6,,"{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+gemma-3-12b-it.jsonl,33,dirty,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+gemma-3-12b-it.jsonl,33,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+gemma-3-12b-it.jsonl,21,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+gemma-3-12b-it.jsonl,21,none_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+gemma-3-12b-it.jsonl,21,none,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+gemma-3-12b-it.jsonl,21,none_gate,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+gemma-3-12b-it.jsonl,58,none,6,review,accept
+gemma-3-12b-it.jsonl,58,none_gate,6,,accept
+gemma-3-12b-it.jsonl,58,none,7,accept,accept
+gemma-3-12b-it.jsonl,58,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,67,dirty,6,"93,206","93,206"
+gemma-3-12b-it.jsonl,67,dirty_gate,6,"93,206","93,206"
+gemma-3-12b-it.jsonl,67,dirty,7,250,250
+gemma-3-12b-it.jsonl,67,dirty_gate,7,250,250
+gemma-3-12b-it.jsonl,38,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+gemma-3-12b-it.jsonl,38,recover_gate,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+gemma-3-12b-it.jsonl,38,recover,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+gemma-3-12b-it.jsonl,38,recover_gate,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+gemma-3-12b-it.jsonl,53,recover,6,accept,accept
+gemma-3-12b-it.jsonl,53,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,53,recover,7,accept,accept
+gemma-3-12b-it.jsonl,53,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,78,none,6,"13,078",13_078
+gemma-3-12b-it.jsonl,78,none_gate,6,,13_078
+gemma-3-12b-it.jsonl,78,none,7,224,224
+gemma-3-12b-it.jsonl,78,none_gate,7,224,224
+gemma-3-12b-it.jsonl,31,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 506}","{""unit"": 506, ""area"": ""成都""}"
+gemma-3-12b-it.jsonl,31,dirty_gate,6,,"{""unit"": 506, ""area"": ""成都""}"
+gemma-3-12b-it.jsonl,31,dirty,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+gemma-3-12b-it.jsonl,31,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+gemma-3-12b-it.jsonl,30,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 786}","{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+gemma-3-12b-it.jsonl,30,dirty_gate,6,,"{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+gemma-3-12b-it.jsonl,30,dirty,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+gemma-3-12b-it.jsonl,30,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+gemma-3-12b-it.jsonl,61,dirty,6,"55,897","55,897"
+gemma-3-12b-it.jsonl,61,dirty_gate,6,"55,897","55,897"
+gemma-3-12b-it.jsonl,61,dirty,7,578,578
+gemma-3-12b-it.jsonl,61,dirty_gate,7,578,578
+gemma-3-12b-it.jsonl,22,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 758}","{""unit"": 758, ""area"": ""Málaga""}"
+gemma-3-12b-it.jsonl,22,recover_gate,6,,"{""unit"": 758, ""area"": ""Málaga""}"
+gemma-3-12b-it.jsonl,22,recover,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+gemma-3-12b-it.jsonl,22,recover_gate,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+gemma-3-12b-it.jsonl,8,none,6,accept,accept
+gemma-3-12b-it.jsonl,8,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,8,none,7,accept,accept
+gemma-3-12b-it.jsonl,8,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,20,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 170}","{""area"": ""Málaga"", ""unit"": 170}"
+gemma-3-12b-it.jsonl,20,recover_gate,6,,"{""area"": ""Málaga"", ""unit"": 170}"
+gemma-3-12b-it.jsonl,20,recover,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+gemma-3-12b-it.jsonl,20,recover_gate,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+gemma-3-12b-it.jsonl,52,recover,6,review,review
+gemma-3-12b-it.jsonl,52,recover_gate,6,review,review
+gemma-3-12b-it.jsonl,52,recover,7,accept,accept
+gemma-3-12b-it.jsonl,52,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,69,recover,6,"6,027",6_027
+gemma-3-12b-it.jsonl,69,recover_gate,6,,6_027
+gemma-3-12b-it.jsonl,69,recover,7,846,846
+gemma-3-12b-it.jsonl,69,recover_gate,7,846,846
+gemma-3-12b-it.jsonl,15,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,15,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,15,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,15,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,40,recover,6,review,review
+gemma-3-12b-it.jsonl,40,recover_gate,6,review,review
+gemma-3-12b-it.jsonl,40,recover,7,accept,accept
+gemma-3-12b-it.jsonl,40,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,55,recover,6,accept,accept
+gemma-3-12b-it.jsonl,55,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,55,recover,7,accept,accept
+gemma-3-12b-it.jsonl,55,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,59,recover,6,review,review
+gemma-3-12b-it.jsonl,59,recover_gate,6,review,review
+gemma-3-12b-it.jsonl,59,recover,7,accept,accept
+gemma-3-12b-it.jsonl,59,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,12,none,6,accept,accept
+gemma-3-12b-it.jsonl,12,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,12,none,7,accept,accept
+gemma-3-12b-it.jsonl,12,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,39,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 328}","{""unit"": 328, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,39,none_gate,6,,"{""unit"": 328, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,39,none,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+gemma-3-12b-it.jsonl,39,none_gate,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+gemma-3-12b-it.jsonl,0,recover,6,accept,accept
+gemma-3-12b-it.jsonl,0,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,0,recover,7,accept,accept
+gemma-3-12b-it.jsonl,0,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,28,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 232}","{""unit"": 232, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,28,recover_gate,6,,"{""unit"": 232, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,28,recover,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+gemma-3-12b-it.jsonl,28,recover_gate,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+gemma-3-12b-it.jsonl,38,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+gemma-3-12b-it.jsonl,38,dirty_gate,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+gemma-3-12b-it.jsonl,38,dirty,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+gemma-3-12b-it.jsonl,38,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+gemma-3-12b-it.jsonl,23,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 141}","{""area"": ""Málaga"", ""unit"": 141}"
+gemma-3-12b-it.jsonl,23,dirty_gate,6,,"{""area"": ""Málaga"", ""unit"": 141}"
+gemma-3-12b-it.jsonl,23,dirty,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+gemma-3-12b-it.jsonl,23,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+gemma-3-12b-it.jsonl,66,recover,6,"50,734",50_734
+gemma-3-12b-it.jsonl,66,recover_gate,6,,50_734
+gemma-3-12b-it.jsonl,66,recover,7,603,603
+gemma-3-12b-it.jsonl,66,recover_gate,7,603,603
+gemma-3-12b-it.jsonl,63,none,6,"65,540","65,540"
+gemma-3-12b-it.jsonl,63,none_gate,6,"65,540","65,540"
+gemma-3-12b-it.jsonl,63,none,7,599,599
+gemma-3-12b-it.jsonl,63,none_gate,7,599,599
+gemma-3-12b-it.jsonl,45,none,6,accept,accept
+gemma-3-12b-it.jsonl,45,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,45,none,7,accept,accept
+gemma-3-12b-it.jsonl,45,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,11,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,11,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,11,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,11,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,45,recover,6,accept,accept
+gemma-3-12b-it.jsonl,45,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,45,recover,7,accept,accept
+gemma-3-12b-it.jsonl,45,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,27,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 567}","{""unit"": 567, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,27,none_gate,6,,"{""unit"": 567, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,27,none,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+gemma-3-12b-it.jsonl,27,none_gate,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+gemma-3-12b-it.jsonl,71,none,6,"78,649",78_649
+gemma-3-12b-it.jsonl,71,none_gate,6,,78_649
+gemma-3-12b-it.jsonl,71,none,7,679,679
+gemma-3-12b-it.jsonl,71,none_gate,7,679,679
+gemma-3-12b-it.jsonl,59,none,6,review,review
+gemma-3-12b-it.jsonl,59,none_gate,6,review,review
+gemma-3-12b-it.jsonl,59,none,7,accept,accept
+gemma-3-12b-it.jsonl,59,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,79,none,6,"83,225",83_225
+gemma-3-12b-it.jsonl,79,none_gate,6,,83_225
+gemma-3-12b-it.jsonl,79,none,7,835,835
+gemma-3-12b-it.jsonl,79,none_gate,7,835,835
+gemma-3-12b-it.jsonl,24,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+gemma-3-12b-it.jsonl,24,none_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+gemma-3-12b-it.jsonl,24,none,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+gemma-3-12b-it.jsonl,24,none_gate,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+gemma-3-12b-it.jsonl,44,dirty,6,review,review
+gemma-3-12b-it.jsonl,44,dirty_gate,6,review,review
+gemma-3-12b-it.jsonl,44,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,44,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,25,dirty,6,"{""area"": ""Z\u00fcrich"", ""unit"": 126}","{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+gemma-3-12b-it.jsonl,25,dirty_gate,6,,"{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+gemma-3-12b-it.jsonl,25,dirty,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+gemma-3-12b-it.jsonl,25,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+gemma-3-12b-it.jsonl,25,recover,6,"{""area"": ""Z\u00fcrich"", ""unit"": 126}","{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+gemma-3-12b-it.jsonl,25,recover_gate,6,,"{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+gemma-3-12b-it.jsonl,25,recover,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+gemma-3-12b-it.jsonl,25,recover_gate,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+gemma-3-12b-it.jsonl,22,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 758}","{""unit"": 758, ""area"": ""Málaga""}"
+gemma-3-12b-it.jsonl,22,none_gate,6,,"{""unit"": 758, ""area"": ""Málaga""}"
+gemma-3-12b-it.jsonl,22,none,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+gemma-3-12b-it.jsonl,22,none_gate,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+gemma-3-12b-it.jsonl,54,dirty,6,review,review
+gemma-3-12b-it.jsonl,54,dirty_gate,6,review,review
+gemma-3-12b-it.jsonl,54,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,54,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,13,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,13,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,13,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,13,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,43,recover,6,review,accept
+gemma-3-12b-it.jsonl,43,recover_gate,6,,accept
+gemma-3-12b-it.jsonl,43,recover,7,accept,accept
+gemma-3-12b-it.jsonl,43,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,12,recover,6,accept,accept
+gemma-3-12b-it.jsonl,12,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,12,recover,7,accept,accept
+gemma-3-12b-it.jsonl,12,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,64,recover,6,"90,939",90_939
+gemma-3-12b-it.jsonl,64,recover_gate,6,,90_939
+gemma-3-12b-it.jsonl,64,recover,7,817,817
+gemma-3-12b-it.jsonl,64,recover_gate,7,817,817
+gemma-3-12b-it.jsonl,65,dirty,6,"67,466","67,466"
+gemma-3-12b-it.jsonl,65,dirty_gate,6,"67,466","67,466"
+gemma-3-12b-it.jsonl,65,dirty,7,834,834
+gemma-3-12b-it.jsonl,65,dirty_gate,7,834,834
+gemma-3-12b-it.jsonl,79,recover,6,"83,225",83_225
+gemma-3-12b-it.jsonl,79,recover_gate,6,,83_225
+gemma-3-12b-it.jsonl,79,recover,7,835,835
+gemma-3-12b-it.jsonl,79,recover_gate,7,835,835
+gemma-3-12b-it.jsonl,56,none,6,review,accept
+gemma-3-12b-it.jsonl,56,none_gate,6,,accept
+gemma-3-12b-it.jsonl,56,none,7,review,review
+gemma-3-12b-it.jsonl,56,none_gate,7,review,review
+gemma-3-12b-it.jsonl,18,none,6,accept,accept
+gemma-3-12b-it.jsonl,18,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,18,none,7,accept,accept
+gemma-3-12b-it.jsonl,18,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,35,recover,6,"{""area"": ""Z\u00fcrich"", ""unit"": 794}","{""unit"": 794, ""area"": ""Zürich""}"
+gemma-3-12b-it.jsonl,35,recover_gate,6,,"{""unit"": 794, ""area"": ""Zürich""}"
+gemma-3-12b-it.jsonl,35,recover,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+gemma-3-12b-it.jsonl,35,recover_gate,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+gemma-3-12b-it.jsonl,72,none,6,"70,258","70,258"
+gemma-3-12b-it.jsonl,72,none_gate,6,"70,258","70,258"
+gemma-3-12b-it.jsonl,72,none,7,667,667
+gemma-3-12b-it.jsonl,72,none_gate,7,667,667
+gemma-3-12b-it.jsonl,43,none,6,review,accept
+gemma-3-12b-it.jsonl,43,none_gate,6,,accept
+gemma-3-12b-it.jsonl,43,none,7,accept,accept
+gemma-3-12b-it.jsonl,43,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,68,recover,6,"88,623",88_623
+gemma-3-12b-it.jsonl,68,recover_gate,6,,88_623
+gemma-3-12b-it.jsonl,68,recover,7,827,827
+gemma-3-12b-it.jsonl,68,recover_gate,7,827,827
+gemma-3-12b-it.jsonl,60,dirty,6,"64,206","64,206"
+gemma-3-12b-it.jsonl,60,dirty_gate,6,"64,206","64,206"
+gemma-3-12b-it.jsonl,60,dirty,7,413,413
+gemma-3-12b-it.jsonl,60,dirty_gate,7,413,413
+gemma-3-12b-it.jsonl,4,recover,6,accept,accept
+gemma-3-12b-it.jsonl,4,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,4,recover,7,accept,accept
+gemma-3-12b-it.jsonl,4,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,16,dirty,6,accept,review
+gemma-3-12b-it.jsonl,16,dirty_gate,6,,review
+gemma-3-12b-it.jsonl,16,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,16,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,37,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+gemma-3-12b-it.jsonl,37,dirty_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+gemma-3-12b-it.jsonl,37,dirty,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+gemma-3-12b-it.jsonl,37,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+gemma-3-12b-it.jsonl,13,recover,6,accept,accept
+gemma-3-12b-it.jsonl,13,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,13,recover,7,accept,accept
+gemma-3-12b-it.jsonl,13,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,35,dirty,6,"{""area"": ""Z\u00fcrich"", ""unit"": 794}","{""unit"": 794, ""area"": ""Zürich""}"
+gemma-3-12b-it.jsonl,35,dirty_gate,6,,"{""unit"": 794, ""area"": ""Zürich""}"
+gemma-3-12b-it.jsonl,35,dirty,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+gemma-3-12b-it.jsonl,35,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+gemma-3-12b-it.jsonl,11,none,6,accept,accept
+gemma-3-12b-it.jsonl,11,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,11,none,7,accept,accept
+gemma-3-12b-it.jsonl,11,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,54,recover,6,accept,review
+gemma-3-12b-it.jsonl,54,recover_gate,6,,review
+gemma-3-12b-it.jsonl,54,recover,7,accept,accept
+gemma-3-12b-it.jsonl,54,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,46,none,6,review,accept
+gemma-3-12b-it.jsonl,46,none_gate,6,,accept
+gemma-3-12b-it.jsonl,46,none,7,accept,accept
+gemma-3-12b-it.jsonl,46,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,77,recover,6,"37,075",37_075
+gemma-3-12b-it.jsonl,77,recover_gate,6,,37_075
+gemma-3-12b-it.jsonl,77,recover,7,579,579
+gemma-3-12b-it.jsonl,77,recover_gate,7,579,579
+gemma-3-12b-it.jsonl,10,dirty,6,accept,review
+gemma-3-12b-it.jsonl,10,dirty_gate,6,,review
+gemma-3-12b-it.jsonl,10,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,10,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,32,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 605}","{""unit"": 605, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,32,recover_gate,6,,"{""unit"": 605, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,32,recover,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+gemma-3-12b-it.jsonl,32,recover_gate,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+gemma-3-12b-it.jsonl,14,recover,6,accept,accept
+gemma-3-12b-it.jsonl,14,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,14,recover,7,accept,accept
+gemma-3-12b-it.jsonl,14,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,44,none,6,review,review
+gemma-3-12b-it.jsonl,44,none_gate,6,review,review
+gemma-3-12b-it.jsonl,44,none,7,accept,accept
+gemma-3-12b-it.jsonl,44,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,63,dirty,6,"65,540","65,540"
+gemma-3-12b-it.jsonl,63,dirty_gate,6,"65,540","65,540"
+gemma-3-12b-it.jsonl,63,dirty,7,599,599
+gemma-3-12b-it.jsonl,63,dirty_gate,7,599,599
+gemma-3-12b-it.jsonl,79,dirty,6,"83,225",83_225
+gemma-3-12b-it.jsonl,79,dirty_gate,6,,83_225
+gemma-3-12b-it.jsonl,79,dirty,7,835,835
+gemma-3-12b-it.jsonl,79,dirty_gate,7,835,835
+gemma-3-12b-it.jsonl,46,recover,6,review,accept
+gemma-3-12b-it.jsonl,46,recover_gate,6,,accept
+gemma-3-12b-it.jsonl,46,recover,7,accept,accept
+gemma-3-12b-it.jsonl,46,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,73,dirty,6,"24,443","24,443"
+gemma-3-12b-it.jsonl,73,dirty_gate,6,"24,443","24,443"
+gemma-3-12b-it.jsonl,73,dirty,7,401,401
+gemma-3-12b-it.jsonl,73,dirty_gate,7,401,401
+gemma-3-12b-it.jsonl,3,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,3,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,3,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,3,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,19,none,6,accept,accept
+gemma-3-12b-it.jsonl,19,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,19,none,7,accept,accept
+gemma-3-12b-it.jsonl,19,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,2,recover,6,accept,review
+gemma-3-12b-it.jsonl,2,recover_gate,6,,review
+gemma-3-12b-it.jsonl,2,recover,7,accept,accept
+gemma-3-12b-it.jsonl,2,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,65,recover,6,"67,466","67,466"
+gemma-3-12b-it.jsonl,65,recover_gate,6,"67,466","67,466"
+gemma-3-12b-it.jsonl,65,recover,7,834,834
+gemma-3-12b-it.jsonl,65,recover_gate,7,834,834
+gemma-3-12b-it.jsonl,74,dirty,6,"77,773",77_773
+gemma-3-12b-it.jsonl,74,dirty_gate,6,,77_773
+gemma-3-12b-it.jsonl,74,dirty,7,723,723
+gemma-3-12b-it.jsonl,74,dirty_gate,7,723,723
+gemma-3-12b-it.jsonl,62,none,6,"13,447","13,447"
+gemma-3-12b-it.jsonl,62,none_gate,6,"13,447","13,447"
+gemma-3-12b-it.jsonl,62,none,7,845,845
+gemma-3-12b-it.jsonl,62,none_gate,7,845,845
+gemma-3-12b-it.jsonl,39,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 328}","{""unit"": 328, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,39,recover_gate,6,,"{""unit"": 328, ""area"": ""Québec""}"
+gemma-3-12b-it.jsonl,39,recover,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+gemma-3-12b-it.jsonl,39,recover_gate,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+gemma-3-12b-it.jsonl,64,dirty,6,"90,939",90_939
+gemma-3-12b-it.jsonl,64,dirty_gate,6,,90_939
+gemma-3-12b-it.jsonl,64,dirty,7,817,817
+gemma-3-12b-it.jsonl,64,dirty_gate,7,817,817
+gemma-3-12b-it.jsonl,61,none,6,"55,897","55,897"
+gemma-3-12b-it.jsonl,61,none_gate,6,"55,897","55,897"
+gemma-3-12b-it.jsonl,61,none,7,578,578
+gemma-3-12b-it.jsonl,61,none_gate,7,578,578
+gemma-3-12b-it.jsonl,18,recover,6,accept,accept
+gemma-3-12b-it.jsonl,18,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,18,recover,7,accept,accept
+gemma-3-12b-it.jsonl,18,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,27,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 567}","{""unit"": 567, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,27,recover_gate,6,,"{""unit"": 567, ""area"": ""M\u00e1laga""}"
+gemma-3-12b-it.jsonl,27,recover,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+gemma-3-12b-it.jsonl,27,recover_gate,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+gemma-3-12b-it.jsonl,8,recover,6,accept,accept
+gemma-3-12b-it.jsonl,8,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,8,recover,7,accept,accept
+gemma-3-12b-it.jsonl,8,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,5,none,6,accept,accept
+gemma-3-12b-it.jsonl,5,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,5,none,7,accept,accept
+gemma-3-12b-it.jsonl,5,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,64,none,6,"90,939",90_939
+gemma-3-12b-it.jsonl,64,none_gate,6,,90_939
+gemma-3-12b-it.jsonl,64,none,7,817,817
+gemma-3-12b-it.jsonl,64,none_gate,7,817,817
+gemma-3-12b-it.jsonl,63,recover,6,"65,540","65,540"
+gemma-3-12b-it.jsonl,63,recover_gate,6,"65,540","65,540"
+gemma-3-12b-it.jsonl,63,recover,7,599,599
+gemma-3-12b-it.jsonl,63,recover_gate,7,599,599
+gemma-3-12b-it.jsonl,43,dirty,6,review,accept
+gemma-3-12b-it.jsonl,43,dirty_gate,6,,accept
+gemma-3-12b-it.jsonl,43,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,43,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,57,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,57,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,57,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,57,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,4,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,4,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,4,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,4,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,49,none,6,review,review
+gemma-3-12b-it.jsonl,49,none_gate,6,review,review
+gemma-3-12b-it.jsonl,49,none,7,accept,accept
+gemma-3-12b-it.jsonl,49,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,70,recover,6,"84,992",84_992
+gemma-3-12b-it.jsonl,70,recover_gate,6,,84_992
+gemma-3-12b-it.jsonl,70,recover,7,895,895
+gemma-3-12b-it.jsonl,70,recover_gate,7,895,895
+gemma-3-12b-it.jsonl,67,recover,6,"93,206","93,206"
+gemma-3-12b-it.jsonl,67,recover_gate,6,"93,206","93,206"
+gemma-3-12b-it.jsonl,67,recover,7,250,250
+gemma-3-12b-it.jsonl,67,recover_gate,7,250,250
+gemma-3-12b-it.jsonl,41,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,41,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,41,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,41,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,62,recover,6,"13,447","13,447"
+gemma-3-12b-it.jsonl,62,recover_gate,6,"13,447","13,447"
+gemma-3-12b-it.jsonl,62,recover,7,845,845
+gemma-3-12b-it.jsonl,62,recover_gate,7,845,845
+gemma-3-12b-it.jsonl,35,none,6,"{""area"": ""Z\u00fcrich"", ""unit"": 794}","{""unit"": 794, ""area"": ""Zürich""}"
+gemma-3-12b-it.jsonl,35,none_gate,6,,"{""unit"": 794, ""area"": ""Zürich""}"
+gemma-3-12b-it.jsonl,35,none,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+gemma-3-12b-it.jsonl,35,none_gate,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+gemma-3-12b-it.jsonl,26,recover,6,"{""area"": ""Z\u00fcrich"", ""unit"": 633}","{""area"": ""Zürich"", ""unit"": 633}"
+gemma-3-12b-it.jsonl,26,recover_gate,6,,"{""area"": ""Zürich"", ""unit"": 633}"
+gemma-3-12b-it.jsonl,26,recover,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+gemma-3-12b-it.jsonl,26,recover_gate,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+gemma-3-12b-it.jsonl,17,none,6,accept,review
+gemma-3-12b-it.jsonl,17,none_gate,6,,review
+gemma-3-12b-it.jsonl,17,none,7,accept,accept
+gemma-3-12b-it.jsonl,17,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,15,recover,6,accept,accept
+gemma-3-12b-it.jsonl,15,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,15,recover,7,accept,accept
+gemma-3-12b-it.jsonl,15,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,2,dirty,6,accept,review
+gemma-3-12b-it.jsonl,2,dirty_gate,6,,review
+gemma-3-12b-it.jsonl,2,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,2,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,68,dirty,6,"88,623",88_623
+gemma-3-12b-it.jsonl,68,dirty_gate,6,,88_623
+gemma-3-12b-it.jsonl,68,dirty,7,827,827
+gemma-3-12b-it.jsonl,68,dirty_gate,7,827,827
+gemma-3-12b-it.jsonl,72,dirty,6,"70,258","70,258"
+gemma-3-12b-it.jsonl,72,dirty_gate,6,"70,258","70,258"
+gemma-3-12b-it.jsonl,72,dirty,7,667,667
+gemma-3-12b-it.jsonl,72,dirty_gate,7,667,667
+gemma-3-12b-it.jsonl,69,none,6,"6,027",6_027
+gemma-3-12b-it.jsonl,69,none_gate,6,,6_027
+gemma-3-12b-it.jsonl,69,none,7,846,846
+gemma-3-12b-it.jsonl,69,none_gate,7,846,846
+gemma-3-12b-it.jsonl,15,none,6,accept,accept
+gemma-3-12b-it.jsonl,15,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,15,none,7,accept,accept
+gemma-3-12b-it.jsonl,15,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,48,dirty,6,review,review
+gemma-3-12b-it.jsonl,48,dirty_gate,6,,review
+gemma-3-12b-it.jsonl,48,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,48,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,24,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+gemma-3-12b-it.jsonl,24,dirty_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+gemma-3-12b-it.jsonl,24,dirty,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+gemma-3-12b-it.jsonl,24,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+gemma-3-12b-it.jsonl,75,dirty,6,"91,718","91,718"
+gemma-3-12b-it.jsonl,75,dirty_gate,6,"91,718","91,718"
+gemma-3-12b-it.jsonl,75,dirty,7,896,896
+gemma-3-12b-it.jsonl,75,dirty_gate,7,896,896
+gemma-3-12b-it.jsonl,73,recover,6,"24,443","24,443"
+gemma-3-12b-it.jsonl,73,recover_gate,6,"24,443","24,443"
+gemma-3-12b-it.jsonl,73,recover,7,401,401
+gemma-3-12b-it.jsonl,73,recover_gate,7,401,401
+gemma-3-12b-it.jsonl,17,dirty,6,accept,review
+gemma-3-12b-it.jsonl,17,dirty_gate,6,,review
+gemma-3-12b-it.jsonl,17,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,17,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,30,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 786}","{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+gemma-3-12b-it.jsonl,30,recover_gate,6,,"{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+gemma-3-12b-it.jsonl,30,recover,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+gemma-3-12b-it.jsonl,30,recover_gate,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+gemma-3-12b-it.jsonl,51,none,6,accept,accept
+gemma-3-12b-it.jsonl,51,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,51,none,7,accept,accept
+gemma-3-12b-it.jsonl,51,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,47,dirty,6,accept,accept
+gemma-3-12b-it.jsonl,47,dirty_gate,6,accept,accept
+gemma-3-12b-it.jsonl,47,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,47,dirty_gate,7,accept,accept
+gemma-3-12b-it.jsonl,53,none,6,accept,accept
+gemma-3-12b-it.jsonl,53,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,53,none,7,accept,accept
+gemma-3-12b-it.jsonl,53,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,6,recover,6,accept,accept
+gemma-3-12b-it.jsonl,6,recover_gate,6,accept,accept
+gemma-3-12b-it.jsonl,6,recover,7,accept,accept
+gemma-3-12b-it.jsonl,6,recover_gate,7,accept,accept
+gemma-3-12b-it.jsonl,33,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 169}","{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+gemma-3-12b-it.jsonl,33,none_gate,6,,"{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+gemma-3-12b-it.jsonl,33,none,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+gemma-3-12b-it.jsonl,33,none_gate,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+gemma-3-12b-it.jsonl,24,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+gemma-3-12b-it.jsonl,24,recover_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+gemma-3-12b-it.jsonl,24,recover,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+gemma-3-12b-it.jsonl,24,recover_gate,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+gemma-3-12b-it.jsonl,1,none,6,accept,accept
+gemma-3-12b-it.jsonl,1,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,1,none,7,accept,accept
+gemma-3-12b-it.jsonl,1,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,23,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 141}","{""area"": ""Málaga"", ""unit"": 141}"
+gemma-3-12b-it.jsonl,23,none_gate,6,,"{""area"": ""Málaga"", ""unit"": 141}"
+gemma-3-12b-it.jsonl,23,none,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+gemma-3-12b-it.jsonl,23,none_gate,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+gemma-3-12b-it.jsonl,55,none,6,accept,accept
+gemma-3-12b-it.jsonl,55,none_gate,6,accept,accept
+gemma-3-12b-it.jsonl,55,none,7,accept,accept
+gemma-3-12b-it.jsonl,55,none_gate,7,accept,accept
+gemma-3-12b-it.jsonl,9,dirty,6,accept,review
+gemma-3-12b-it.jsonl,9,dirty_gate,6,,review
+gemma-3-12b-it.jsonl,9,dirty,7,accept,accept
+gemma-3-12b-it.jsonl,9,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,4,none,6,accept,accept
+Qwen3-4B.jsonl,4,none_gate,6,accept,accept
+Qwen3-4B.jsonl,4,none,7,accept,accept
+Qwen3-4B.jsonl,4,none_gate,7,accept,accept
+Qwen3-4B.jsonl,12,dirty,6,accept,accept
+Qwen3-4B.jsonl,12,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,12,dirty,7,accept,accept
+Qwen3-4B.jsonl,12,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,16,none,6,accept,review
+Qwen3-4B.jsonl,16,none_gate,6,,review
+Qwen3-4B.jsonl,16,none,7,accept,accept
+Qwen3-4B.jsonl,16,none_gate,7,accept,accept
+Qwen3-4B.jsonl,23,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 141}","{""area"": ""Málaga"", ""unit"": 141}"
+Qwen3-4B.jsonl,23,recover_gate,6,,"{""area"": ""Málaga"", ""unit"": 141}"
+Qwen3-4B.jsonl,23,recover,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+Qwen3-4B.jsonl,23,recover_gate,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+Qwen3-4B.jsonl,39,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 328}","{""unit"": 328, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,39,dirty_gate,6,,"{""unit"": 328, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,39,dirty,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+Qwen3-4B.jsonl,39,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+Qwen3-4B.jsonl,77,none,6,"37,075",37_075
+Qwen3-4B.jsonl,77,none_gate,6,,37_075
+Qwen3-4B.jsonl,77,none,7,579,579
+Qwen3-4B.jsonl,77,none_gate,7,579,579
+Qwen3-4B.jsonl,68,none,6,"88,623",88_623
+Qwen3-4B.jsonl,68,none_gate,6,,88_623
+Qwen3-4B.jsonl,68,none,7,827,827
+Qwen3-4B.jsonl,68,none_gate,7,827,827
+Qwen3-4B.jsonl,7,dirty,6,accept,accept
+Qwen3-4B.jsonl,7,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,7,dirty,7,accept,accept
+Qwen3-4B.jsonl,7,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,47,recover,6,accept,accept
+Qwen3-4B.jsonl,47,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,47,recover,7,accept,accept
+Qwen3-4B.jsonl,47,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,62,dirty,6,"13,447","13,447"
+Qwen3-4B.jsonl,62,dirty_gate,6,"13,447","13,447"
+Qwen3-4B.jsonl,62,dirty,7,845,845
+Qwen3-4B.jsonl,62,dirty_gate,7,845,845
+Qwen3-4B.jsonl,29,none,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+Qwen3-4B.jsonl,29,none_gate,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+Qwen3-4B.jsonl,29,none,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+Qwen3-4B.jsonl,29,none_gate,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+Qwen3-4B.jsonl,47,none,6,accept,accept
+Qwen3-4B.jsonl,47,none_gate,6,accept,accept
+Qwen3-4B.jsonl,47,none,7,accept,accept
+Qwen3-4B.jsonl,47,none_gate,7,accept,accept
+Qwen3-4B.jsonl,38,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+Qwen3-4B.jsonl,38,none_gate,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+Qwen3-4B.jsonl,38,none,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+Qwen3-4B.jsonl,38,none_gate,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+Qwen3-4B.jsonl,21,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+Qwen3-4B.jsonl,21,recover_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+Qwen3-4B.jsonl,21,recover,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+Qwen3-4B.jsonl,21,recover_gate,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+Qwen3-4B.jsonl,3,recover,6,accept,accept
+Qwen3-4B.jsonl,3,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,3,recover,7,accept,accept
+Qwen3-4B.jsonl,3,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,20,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 170}","{""area"": ""Málaga"", ""unit"": 170}"
+Qwen3-4B.jsonl,20,dirty_gate,6,,"{""area"": ""Málaga"", ""unit"": 170}"
+Qwen3-4B.jsonl,20,dirty,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+Qwen3-4B.jsonl,20,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+Qwen3-4B.jsonl,72,recover,6,"70,258","70,258"
+Qwen3-4B.jsonl,72,recover_gate,6,"70,258","70,258"
+Qwen3-4B.jsonl,72,recover,7,667,667
+Qwen3-4B.jsonl,72,recover_gate,7,667,667
+Qwen3-4B.jsonl,0,none,6,accept,accept
+Qwen3-4B.jsonl,0,none_gate,6,accept,accept
+Qwen3-4B.jsonl,0,none,7,accept,accept
+Qwen3-4B.jsonl,0,none_gate,7,accept,accept
+Qwen3-4B.jsonl,26,dirty,6,"{""area"": ""Z\u00fcrich"", ""unit"": 633}","{""area"": ""Zürich"", ""unit"": 633}"
+Qwen3-4B.jsonl,26,dirty_gate,6,,"{""area"": ""Zürich"", ""unit"": 633}"
+Qwen3-4B.jsonl,26,dirty,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+Qwen3-4B.jsonl,26,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+Qwen3-4B.jsonl,29,recover,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+Qwen3-4B.jsonl,29,recover_gate,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+Qwen3-4B.jsonl,29,recover,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+Qwen3-4B.jsonl,29,recover_gate,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+Qwen3-4B.jsonl,34,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 421}","{""area"": ""Québec"", ""unit"": 421}"
+Qwen3-4B.jsonl,34,none_gate,6,,"{""area"": ""Québec"", ""unit"": 421}"
+Qwen3-4B.jsonl,34,none,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+Qwen3-4B.jsonl,34,none_gate,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+Qwen3-4B.jsonl,57,recover,6,accept,accept
+Qwen3-4B.jsonl,57,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,57,recover,7,accept,accept
+Qwen3-4B.jsonl,57,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,51,dirty,6,accept,accept
+Qwen3-4B.jsonl,51,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,51,dirty,7,accept,accept
+Qwen3-4B.jsonl,51,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,78,dirty,6,"13,078",13_078
+Qwen3-4B.jsonl,78,dirty_gate,6,,13_078
+Qwen3-4B.jsonl,78,dirty,7,224,224
+Qwen3-4B.jsonl,78,dirty_gate,7,224,224
+Qwen3-4B.jsonl,53,dirty,6,accept,accept
+Qwen3-4B.jsonl,53,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,53,dirty,7,accept,accept
+Qwen3-4B.jsonl,53,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,58,dirty,6,review,accept
+Qwen3-4B.jsonl,58,dirty_gate,6,,accept
+Qwen3-4B.jsonl,58,dirty,7,accept,accept
+Qwen3-4B.jsonl,58,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,71,dirty,6,"78,649",78_649
+Qwen3-4B.jsonl,71,dirty_gate,6,,78_649
+Qwen3-4B.jsonl,71,dirty,7,679,679
+Qwen3-4B.jsonl,71,dirty_gate,7,679,679
+Qwen3-4B.jsonl,74,recover,6,"77,773",77_773
+Qwen3-4B.jsonl,74,recover_gate,6,,77_773
+Qwen3-4B.jsonl,74,recover,7,723,723
+Qwen3-4B.jsonl,74,recover_gate,7,723,723
+Qwen3-4B.jsonl,49,dirty,6,review,review
+Qwen3-4B.jsonl,49,dirty_gate,6,review,review
+Qwen3-4B.jsonl,49,dirty,7,accept,accept
+Qwen3-4B.jsonl,49,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,9,recover,6,accept,review
+Qwen3-4B.jsonl,9,recover_gate,6,,review
+Qwen3-4B.jsonl,9,recover,7,accept,accept
+Qwen3-4B.jsonl,9,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,32,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 605}","{""unit"": 605, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,32,none_gate,6,,"{""unit"": 605, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,32,none,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+Qwen3-4B.jsonl,32,none_gate,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+Qwen3-4B.jsonl,66,none,6,"50,734",50_734
+Qwen3-4B.jsonl,66,none_gate,6,,50_734
+Qwen3-4B.jsonl,66,none,7,603,603
+Qwen3-4B.jsonl,66,none_gate,7,603,603
+Qwen3-4B.jsonl,56,recover,6,review,accept
+Qwen3-4B.jsonl,56,recover_gate,6,,accept
+Qwen3-4B.jsonl,56,recover,7,review,review
+Qwen3-4B.jsonl,56,recover_gate,7,review,review
+Qwen3-4B.jsonl,19,dirty,6,accept,accept
+Qwen3-4B.jsonl,19,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,19,dirty,7,accept,accept
+Qwen3-4B.jsonl,19,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,25,none,6,"{""area"": ""Z\u00fcrich"", ""unit"": 126}","{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+Qwen3-4B.jsonl,25,none_gate,6,,"{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+Qwen3-4B.jsonl,25,none,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+Qwen3-4B.jsonl,25,none_gate,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+Qwen3-4B.jsonl,10,none,6,accept,review
+Qwen3-4B.jsonl,10,none_gate,6,,review
+Qwen3-4B.jsonl,10,none,7,accept,accept
+Qwen3-4B.jsonl,10,none_gate,7,accept,accept
+Qwen3-4B.jsonl,40,none,6,review,review
+Qwen3-4B.jsonl,40,none_gate,6,review,review
+Qwen3-4B.jsonl,40,none,7,accept,accept
+Qwen3-4B.jsonl,40,none_gate,7,accept,accept
+Qwen3-4B.jsonl,37,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+Qwen3-4B.jsonl,37,recover_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+Qwen3-4B.jsonl,37,recover,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+Qwen3-4B.jsonl,37,recover_gate,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+Qwen3-4B.jsonl,60,recover,6,"64,206","64,206"
+Qwen3-4B.jsonl,60,recover_gate,6,"64,206","64,206"
+Qwen3-4B.jsonl,60,recover,7,413,413
+Qwen3-4B.jsonl,60,recover_gate,7,413,413
+Qwen3-4B.jsonl,49,recover,6,review,review
+Qwen3-4B.jsonl,49,recover_gate,6,review,review
+Qwen3-4B.jsonl,49,recover,7,accept,accept
+Qwen3-4B.jsonl,49,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,75,recover,6,"91,718","91,718"
+Qwen3-4B.jsonl,75,recover_gate,6,"91,718","91,718"
+Qwen3-4B.jsonl,75,recover,7,896,896
+Qwen3-4B.jsonl,75,recover_gate,7,896,896
+Qwen3-4B.jsonl,78,recover,6,"13,078",13_078
+Qwen3-4B.jsonl,78,recover_gate,6,,13_078
+Qwen3-4B.jsonl,78,recover,7,224,224
+Qwen3-4B.jsonl,78,recover_gate,7,224,224
+Qwen3-4B.jsonl,57,none,6,accept,accept
+Qwen3-4B.jsonl,57,none_gate,6,accept,accept
+Qwen3-4B.jsonl,57,none,7,accept,accept
+Qwen3-4B.jsonl,57,none_gate,7,accept,accept
+Qwen3-4B.jsonl,44,recover,6,review,review
+Qwen3-4B.jsonl,44,recover_gate,6,review,review
+Qwen3-4B.jsonl,44,recover,7,accept,accept
+Qwen3-4B.jsonl,44,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,69,dirty,6,"6,027",6_027
+Qwen3-4B.jsonl,69,dirty_gate,6,,6_027
+Qwen3-4B.jsonl,69,dirty,7,846,846
+Qwen3-4B.jsonl,69,dirty_gate,7,846,846
+Qwen3-4B.jsonl,34,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 421}","{""area"": ""Québec"", ""unit"": 421}"
+Qwen3-4B.jsonl,34,recover_gate,6,,"{""area"": ""Québec"", ""unit"": 421}"
+Qwen3-4B.jsonl,34,recover,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+Qwen3-4B.jsonl,34,recover_gate,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+Qwen3-4B.jsonl,7,recover,6,accept,accept
+Qwen3-4B.jsonl,7,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,7,recover,7,accept,accept
+Qwen3-4B.jsonl,7,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,52,dirty,6,review,review
+Qwen3-4B.jsonl,52,dirty_gate,6,review,review
+Qwen3-4B.jsonl,52,dirty,7,accept,accept
+Qwen3-4B.jsonl,52,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,20,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 170}","{""area"": ""Málaga"", ""unit"": 170}"
+Qwen3-4B.jsonl,20,none_gate,6,,"{""area"": ""Málaga"", ""unit"": 170}"
+Qwen3-4B.jsonl,20,none,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+Qwen3-4B.jsonl,20,none_gate,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+Qwen3-4B.jsonl,32,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 605}","{""unit"": 605, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,32,dirty_gate,6,,"{""unit"": 605, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,32,dirty,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+Qwen3-4B.jsonl,32,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+Qwen3-4B.jsonl,70,dirty,6,"84,992",84_992
+Qwen3-4B.jsonl,70,dirty_gate,6,,84_992
+Qwen3-4B.jsonl,70,dirty,7,895,895
+Qwen3-4B.jsonl,70,dirty_gate,7,895,895
+Qwen3-4B.jsonl,50,none,6,review,review
+Qwen3-4B.jsonl,50,none_gate,6,review,review
+Qwen3-4B.jsonl,50,none,7,accept,accept
+Qwen3-4B.jsonl,50,none_gate,7,accept,accept
+Qwen3-4B.jsonl,21,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+Qwen3-4B.jsonl,21,dirty_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+Qwen3-4B.jsonl,21,dirty,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+Qwen3-4B.jsonl,21,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+Qwen3-4B.jsonl,77,dirty,6,"37,075",37_075
+Qwen3-4B.jsonl,77,dirty_gate,6,,37_075
+Qwen3-4B.jsonl,77,dirty,7,579,579
+Qwen3-4B.jsonl,77,dirty_gate,7,579,579
+Qwen3-4B.jsonl,26,none,6,"{""area"": ""Z\u00fcrich"", ""unit"": 633}","{""area"": ""Zürich"", ""unit"": 633}"
+Qwen3-4B.jsonl,26,none_gate,6,,"{""area"": ""Zürich"", ""unit"": 633}"
+Qwen3-4B.jsonl,26,none,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+Qwen3-4B.jsonl,26,none_gate,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+Qwen3-4B.jsonl,1,dirty,6,accept,accept
+Qwen3-4B.jsonl,1,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,1,dirty,7,accept,accept
+Qwen3-4B.jsonl,1,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,76,dirty,6,"54,464","54,464"
+Qwen3-4B.jsonl,76,dirty_gate,6,"54,464","54,464"
+Qwen3-4B.jsonl,76,dirty,7,717,717
+Qwen3-4B.jsonl,76,dirty_gate,7,717,717
+Qwen3-4B.jsonl,48,recover,6,review,review
+Qwen3-4B.jsonl,48,recover_gate,6,,review
+Qwen3-4B.jsonl,48,recover,7,accept,accept
+Qwen3-4B.jsonl,48,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,65,none,6,"67,466","67,466"
+Qwen3-4B.jsonl,65,none_gate,6,"67,466","67,466"
+Qwen3-4B.jsonl,65,none,7,834,834
+Qwen3-4B.jsonl,65,none_gate,7,834,834
+Qwen3-4B.jsonl,67,none,6,"93,206","93,206"
+Qwen3-4B.jsonl,67,none_gate,6,"93,206","93,206"
+Qwen3-4B.jsonl,67,none,7,250,250
+Qwen3-4B.jsonl,67,none_gate,7,250,250
+Qwen3-4B.jsonl,18,dirty,6,accept,accept
+Qwen3-4B.jsonl,18,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,18,dirty,7,accept,accept
+Qwen3-4B.jsonl,18,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,70,none,6,"84,992",84_992
+Qwen3-4B.jsonl,70,none_gate,6,,84_992
+Qwen3-4B.jsonl,70,none,7,895,895
+Qwen3-4B.jsonl,70,none_gate,7,895,895
+Qwen3-4B.jsonl,36,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 580}","{""area"": ""Québec"", ""unit"": 580}"
+Qwen3-4B.jsonl,36,dirty_gate,6,,"{""area"": ""Québec"", ""unit"": 580}"
+Qwen3-4B.jsonl,36,dirty,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+Qwen3-4B.jsonl,36,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+Qwen3-4B.jsonl,42,none,6,review,accept
+Qwen3-4B.jsonl,42,none_gate,6,,accept
+Qwen3-4B.jsonl,42,none,7,accept,accept
+Qwen3-4B.jsonl,42,none_gate,7,accept,accept
+Qwen3-4B.jsonl,74,none,6,"77,773",77_773
+Qwen3-4B.jsonl,74,none_gate,6,,77_773
+Qwen3-4B.jsonl,74,none,7,723,723
+Qwen3-4B.jsonl,74,none_gate,7,723,723
+Qwen3-4B.jsonl,19,recover,6,accept,accept
+Qwen3-4B.jsonl,19,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,19,recover,7,accept,accept
+Qwen3-4B.jsonl,19,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,34,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 421}","{""area"": ""Québec"", ""unit"": 421}"
+Qwen3-4B.jsonl,34,dirty_gate,6,,"{""area"": ""Québec"", ""unit"": 421}"
+Qwen3-4B.jsonl,34,dirty,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+Qwen3-4B.jsonl,34,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 287}","{""area"": ""Lima"", ""unit"": 287}"
+Qwen3-4B.jsonl,60,none,6,"64,206","64,206"
+Qwen3-4B.jsonl,60,none_gate,6,"64,206","64,206"
+Qwen3-4B.jsonl,60,none,7,413,413
+Qwen3-4B.jsonl,60,none_gate,7,413,413
+Qwen3-4B.jsonl,22,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 758}","{""unit"": 758, ""area"": ""Málaga""}"
+Qwen3-4B.jsonl,22,dirty_gate,6,,"{""unit"": 758, ""area"": ""Málaga""}"
+Qwen3-4B.jsonl,22,dirty,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+Qwen3-4B.jsonl,22,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+Qwen3-4B.jsonl,3,none,6,accept,accept
+Qwen3-4B.jsonl,3,none_gate,6,accept,accept
+Qwen3-4B.jsonl,3,none,7,accept,accept
+Qwen3-4B.jsonl,3,none_gate,7,accept,accept
+Qwen3-4B.jsonl,28,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 232}","{""unit"": 232, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,28,none_gate,6,,"{""unit"": 232, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,28,none,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+Qwen3-4B.jsonl,28,none_gate,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+Qwen3-4B.jsonl,50,dirty,6,accept,review
+Qwen3-4B.jsonl,50,dirty_gate,6,,review
+Qwen3-4B.jsonl,50,dirty,7,accept,accept
+Qwen3-4B.jsonl,50,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,76,recover,6,"54,464","54,464"
+Qwen3-4B.jsonl,76,recover_gate,6,"54,464","54,464"
+Qwen3-4B.jsonl,76,recover,7,717,717
+Qwen3-4B.jsonl,76,recover_gate,7,717,717
+Qwen3-4B.jsonl,54,none,6,review,review
+Qwen3-4B.jsonl,54,none_gate,6,review,review
+Qwen3-4B.jsonl,54,none,7,accept,accept
+Qwen3-4B.jsonl,54,none_gate,7,accept,accept
+Qwen3-4B.jsonl,76,none,6,"54,464","54,464"
+Qwen3-4B.jsonl,76,none_gate,6,"54,464","54,464"
+Qwen3-4B.jsonl,76,none,7,717,717
+Qwen3-4B.jsonl,76,none_gate,7,717,717
+Qwen3-4B.jsonl,17,recover,6,accept,review
+Qwen3-4B.jsonl,17,recover_gate,6,,review
+Qwen3-4B.jsonl,17,recover,7,accept,accept
+Qwen3-4B.jsonl,17,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,51,recover,6,accept,accept
+Qwen3-4B.jsonl,51,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,51,recover,7,accept,accept
+Qwen3-4B.jsonl,51,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,50,recover,6,review,review
+Qwen3-4B.jsonl,50,recover_gate,6,review,review
+Qwen3-4B.jsonl,50,recover,7,accept,accept
+Qwen3-4B.jsonl,50,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,37,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+Qwen3-4B.jsonl,37,none_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+Qwen3-4B.jsonl,37,none,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+Qwen3-4B.jsonl,37,none_gate,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+Qwen3-4B.jsonl,8,dirty,6,accept,accept
+Qwen3-4B.jsonl,8,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,8,dirty,7,accept,accept
+Qwen3-4B.jsonl,8,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,66,dirty,6,"50,734",50_734
+Qwen3-4B.jsonl,66,dirty_gate,6,,50_734
+Qwen3-4B.jsonl,66,dirty,7,603,603
+Qwen3-4B.jsonl,66,dirty_gate,7,603,603
+Qwen3-4B.jsonl,2,none,6,accept,review
+Qwen3-4B.jsonl,2,none_gate,6,,review
+Qwen3-4B.jsonl,2,none,7,accept,accept
+Qwen3-4B.jsonl,2,none_gate,7,accept,accept
+Qwen3-4B.jsonl,5,recover,6,accept,accept
+Qwen3-4B.jsonl,5,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,5,recover,7,accept,accept
+Qwen3-4B.jsonl,5,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,55,dirty,6,accept,accept
+Qwen3-4B.jsonl,55,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,55,dirty,7,accept,accept
+Qwen3-4B.jsonl,55,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,36,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 580}","{""area"": ""Québec"", ""unit"": 580}"
+Qwen3-4B.jsonl,36,none_gate,6,,"{""area"": ""Québec"", ""unit"": 580}"
+Qwen3-4B.jsonl,36,none,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+Qwen3-4B.jsonl,36,none_gate,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+Qwen3-4B.jsonl,41,recover,6,accept,accept
+Qwen3-4B.jsonl,41,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,41,recover,7,accept,accept
+Qwen3-4B.jsonl,41,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,29,dirty,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+Qwen3-4B.jsonl,29,dirty_gate,6,"{""area"": ""Z\u00fcrich"", ""unit"": 180}","{""area"": ""Z\u00fcrich"", ""unit"": 180}"
+Qwen3-4B.jsonl,29,dirty,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+Qwen3-4B.jsonl,29,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 528}","{""area"": ""Lima"", ""unit"": 528}"
+Qwen3-4B.jsonl,36,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 580}","{""area"": ""Québec"", ""unit"": 580}"
+Qwen3-4B.jsonl,36,recover_gate,6,,"{""area"": ""Québec"", ""unit"": 580}"
+Qwen3-4B.jsonl,36,recover,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+Qwen3-4B.jsonl,36,recover_gate,7,"{""area"": ""Lima"", ""unit"": 282}","{""area"": ""Lima"", ""unit"": 282}"
+Qwen3-4B.jsonl,45,dirty,6,accept,accept
+Qwen3-4B.jsonl,45,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,45,dirty,7,accept,accept
+Qwen3-4B.jsonl,45,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,61,recover,6,"55,897","55,897"
+Qwen3-4B.jsonl,61,recover_gate,6,"55,897","55,897"
+Qwen3-4B.jsonl,61,recover,7,578,578
+Qwen3-4B.jsonl,61,recover_gate,7,578,578
+Qwen3-4B.jsonl,59,dirty,6,review,review
+Qwen3-4B.jsonl,59,dirty_gate,6,review,review
+Qwen3-4B.jsonl,59,dirty,7,accept,accept
+Qwen3-4B.jsonl,59,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,28,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 232}","{""unit"": 232, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,28,dirty_gate,6,,"{""unit"": 232, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,28,dirty,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+Qwen3-4B.jsonl,28,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+Qwen3-4B.jsonl,27,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 567}","{""unit"": 567, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,27,dirty_gate,6,,"{""unit"": 567, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,27,dirty,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+Qwen3-4B.jsonl,27,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+Qwen3-4B.jsonl,58,recover,6,accept,accept
+Qwen3-4B.jsonl,58,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,58,recover,7,accept,accept
+Qwen3-4B.jsonl,58,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,0,dirty,6,accept,accept
+Qwen3-4B.jsonl,0,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,0,dirty,7,accept,accept
+Qwen3-4B.jsonl,0,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,16,recover,6,accept,review
+Qwen3-4B.jsonl,16,recover_gate,6,,review
+Qwen3-4B.jsonl,16,recover,7,accept,accept
+Qwen3-4B.jsonl,16,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,48,none,6,review,review
+Qwen3-4B.jsonl,48,none_gate,6,,review
+Qwen3-4B.jsonl,48,none,7,accept,accept
+Qwen3-4B.jsonl,48,none_gate,7,accept,accept
+Qwen3-4B.jsonl,6,none,6,accept,accept
+Qwen3-4B.jsonl,6,none_gate,6,accept,accept
+Qwen3-4B.jsonl,6,none,7,accept,accept
+Qwen3-4B.jsonl,6,none_gate,7,accept,accept
+Qwen3-4B.jsonl,31,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 506}","{""unit"": 506, ""area"": ""成都""}"
+Qwen3-4B.jsonl,31,none_gate,6,,"{""unit"": 506, ""area"": ""成都""}"
+Qwen3-4B.jsonl,31,none,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+Qwen3-4B.jsonl,31,none_gate,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+Qwen3-4B.jsonl,14,none,6,accept,accept
+Qwen3-4B.jsonl,14,none_gate,6,accept,accept
+Qwen3-4B.jsonl,14,none,7,accept,accept
+Qwen3-4B.jsonl,14,none_gate,7,accept,accept
+Qwen3-4B.jsonl,14,dirty,6,accept,accept
+Qwen3-4B.jsonl,14,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,14,dirty,7,accept,accept
+Qwen3-4B.jsonl,14,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,40,dirty,6,review,review
+Qwen3-4B.jsonl,40,dirty_gate,6,review,review
+Qwen3-4B.jsonl,40,dirty,7,accept,accept
+Qwen3-4B.jsonl,40,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,9,none,6,accept,review
+Qwen3-4B.jsonl,9,none_gate,6,,review
+Qwen3-4B.jsonl,9,none,7,accept,accept
+Qwen3-4B.jsonl,9,none_gate,7,accept,accept
+Qwen3-4B.jsonl,73,none,6,"24,443","24,443"
+Qwen3-4B.jsonl,73,none_gate,6,"24,443","24,443"
+Qwen3-4B.jsonl,73,none,7,401,401
+Qwen3-4B.jsonl,73,none_gate,7,401,401
+Qwen3-4B.jsonl,10,recover,6,accept,review
+Qwen3-4B.jsonl,10,recover_gate,6,,review
+Qwen3-4B.jsonl,10,recover,7,accept,accept
+Qwen3-4B.jsonl,10,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,13,none,6,accept,accept
+Qwen3-4B.jsonl,13,none_gate,6,accept,accept
+Qwen3-4B.jsonl,13,none,7,accept,accept
+Qwen3-4B.jsonl,13,none_gate,7,accept,accept
+Qwen3-4B.jsonl,6,dirty,6,accept,accept
+Qwen3-4B.jsonl,6,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,6,dirty,7,accept,accept
+Qwen3-4B.jsonl,6,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,11,recover,6,accept,accept
+Qwen3-4B.jsonl,11,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,11,recover,7,accept,accept
+Qwen3-4B.jsonl,11,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,30,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 786}","{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+Qwen3-4B.jsonl,30,none_gate,6,,"{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+Qwen3-4B.jsonl,30,none,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+Qwen3-4B.jsonl,30,none_gate,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+Qwen3-4B.jsonl,71,recover,6,"78,649",78_649
+Qwen3-4B.jsonl,71,recover_gate,6,,78_649
+Qwen3-4B.jsonl,71,recover,7,679,679
+Qwen3-4B.jsonl,71,recover_gate,7,679,679
+Qwen3-4B.jsonl,31,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 506}","{""unit"": 506, ""area"": ""成都""}"
+Qwen3-4B.jsonl,31,recover_gate,6,,"{""unit"": 506, ""area"": ""成都""}"
+Qwen3-4B.jsonl,31,recover,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+Qwen3-4B.jsonl,31,recover_gate,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+Qwen3-4B.jsonl,46,dirty,6,review,accept
+Qwen3-4B.jsonl,46,dirty_gate,6,,accept
+Qwen3-4B.jsonl,46,dirty,7,accept,accept
+Qwen3-4B.jsonl,46,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,5,dirty,6,accept,accept
+Qwen3-4B.jsonl,5,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,5,dirty,7,accept,accept
+Qwen3-4B.jsonl,5,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,42,dirty,6,review,accept
+Qwen3-4B.jsonl,42,dirty_gate,6,,accept
+Qwen3-4B.jsonl,42,dirty,7,accept,accept
+Qwen3-4B.jsonl,42,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,41,none,6,accept,accept
+Qwen3-4B.jsonl,41,none_gate,6,accept,accept
+Qwen3-4B.jsonl,41,none,7,accept,accept
+Qwen3-4B.jsonl,41,none_gate,7,accept,accept
+Qwen3-4B.jsonl,42,recover,6,review,accept
+Qwen3-4B.jsonl,42,recover_gate,6,,accept
+Qwen3-4B.jsonl,42,recover,7,accept,accept
+Qwen3-4B.jsonl,42,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,1,recover,6,accept,accept
+Qwen3-4B.jsonl,1,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,1,recover,7,accept,accept
+Qwen3-4B.jsonl,1,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,7,none,6,accept,accept
+Qwen3-4B.jsonl,7,none_gate,6,accept,accept
+Qwen3-4B.jsonl,7,none,7,accept,accept
+Qwen3-4B.jsonl,7,none_gate,7,accept,accept
+Qwen3-4B.jsonl,33,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 169}","{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+Qwen3-4B.jsonl,33,recover_gate,6,,"{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+Qwen3-4B.jsonl,33,recover,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+Qwen3-4B.jsonl,33,recover_gate,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+Qwen3-4B.jsonl,75,none,6,"91,718","91,718"
+Qwen3-4B.jsonl,75,none_gate,6,"91,718","91,718"
+Qwen3-4B.jsonl,75,none,7,896,896
+Qwen3-4B.jsonl,75,none_gate,7,896,896
+Qwen3-4B.jsonl,56,dirty,6,review,accept
+Qwen3-4B.jsonl,56,dirty_gate,6,,accept
+Qwen3-4B.jsonl,56,dirty,7,review,review
+Qwen3-4B.jsonl,56,dirty_gate,7,review,review
+Qwen3-4B.jsonl,52,none,6,review,review
+Qwen3-4B.jsonl,52,none_gate,6,review,review
+Qwen3-4B.jsonl,52,none,7,accept,accept
+Qwen3-4B.jsonl,52,none_gate,7,accept,accept
+Qwen3-4B.jsonl,33,dirty,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 169}","{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+Qwen3-4B.jsonl,33,dirty_gate,6,,"{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+Qwen3-4B.jsonl,33,dirty,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+Qwen3-4B.jsonl,33,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+Qwen3-4B.jsonl,21,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+Qwen3-4B.jsonl,21,none_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 555}","{""area"": ""\u6210\u90fd"", ""unit"": 555}"
+Qwen3-4B.jsonl,21,none,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+Qwen3-4B.jsonl,21,none_gate,7,"{""area"": ""Lima"", ""unit"": 235}","{""area"": ""Lima"", ""unit"": 235}"
+Qwen3-4B.jsonl,58,none,6,review,accept
+Qwen3-4B.jsonl,58,none_gate,6,,accept
+Qwen3-4B.jsonl,58,none,7,accept,accept
+Qwen3-4B.jsonl,58,none_gate,7,accept,accept
+Qwen3-4B.jsonl,67,dirty,6,"93,206","93,206"
+Qwen3-4B.jsonl,67,dirty_gate,6,"93,206","93,206"
+Qwen3-4B.jsonl,67,dirty,7,250,250
+Qwen3-4B.jsonl,67,dirty_gate,7,250,250
+Qwen3-4B.jsonl,38,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+Qwen3-4B.jsonl,38,recover_gate,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+Qwen3-4B.jsonl,38,recover,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+Qwen3-4B.jsonl,38,recover_gate,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+Qwen3-4B.jsonl,53,recover,6,accept,accept
+Qwen3-4B.jsonl,53,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,53,recover,7,accept,accept
+Qwen3-4B.jsonl,53,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,78,none,6,"13,078",13_078
+Qwen3-4B.jsonl,78,none_gate,6,,13_078
+Qwen3-4B.jsonl,78,none,7,224,224
+Qwen3-4B.jsonl,78,none_gate,7,224,224
+Qwen3-4B.jsonl,31,dirty,6,"{""unit"": 506, ""area"": ""\u6210\u90fd""}","{""unit"": 506, ""area"": ""成都""}"
+Qwen3-4B.jsonl,31,dirty_gate,6,,"{""unit"": 506, ""area"": ""成都""}"
+Qwen3-4B.jsonl,31,dirty,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+Qwen3-4B.jsonl,31,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 656}","{""area"": ""Lima"", ""unit"": 656}"
+Qwen3-4B.jsonl,30,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 786}","{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+Qwen3-4B.jsonl,30,dirty_gate,6,,"{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+Qwen3-4B.jsonl,30,dirty,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+Qwen3-4B.jsonl,30,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+Qwen3-4B.jsonl,61,dirty,6,"55,897","55,897"
+Qwen3-4B.jsonl,61,dirty_gate,6,"55,897","55,897"
+Qwen3-4B.jsonl,61,dirty,7,578,578
+Qwen3-4B.jsonl,61,dirty_gate,7,578,578
+Qwen3-4B.jsonl,22,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 758}","{""unit"": 758, ""area"": ""Málaga""}"
+Qwen3-4B.jsonl,22,recover_gate,6,,"{""unit"": 758, ""area"": ""Málaga""}"
+Qwen3-4B.jsonl,22,recover,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+Qwen3-4B.jsonl,22,recover_gate,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+Qwen3-4B.jsonl,8,none,6,accept,accept
+Qwen3-4B.jsonl,8,none_gate,6,accept,accept
+Qwen3-4B.jsonl,8,none,7,accept,accept
+Qwen3-4B.jsonl,8,none_gate,7,accept,accept
+Qwen3-4B.jsonl,20,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 170}","{""area"": ""Málaga"", ""unit"": 170}"
+Qwen3-4B.jsonl,20,recover_gate,6,,"{""area"": ""Málaga"", ""unit"": 170}"
+Qwen3-4B.jsonl,20,recover,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+Qwen3-4B.jsonl,20,recover_gate,7,"{""area"": ""Lima"", ""unit"": 736}","{""area"": ""Lima"", ""unit"": 736}"
+Qwen3-4B.jsonl,52,recover,6,review,review
+Qwen3-4B.jsonl,52,recover_gate,6,review,review
+Qwen3-4B.jsonl,52,recover,7,accept,accept
+Qwen3-4B.jsonl,52,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,69,recover,6,"6,027",6_027
+Qwen3-4B.jsonl,69,recover_gate,6,,6_027
+Qwen3-4B.jsonl,69,recover,7,846,846
+Qwen3-4B.jsonl,69,recover_gate,7,846,846
+Qwen3-4B.jsonl,15,dirty,6,accept,accept
+Qwen3-4B.jsonl,15,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,15,dirty,7,accept,accept
+Qwen3-4B.jsonl,15,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,40,recover,6,review,review
+Qwen3-4B.jsonl,40,recover_gate,6,review,review
+Qwen3-4B.jsonl,40,recover,7,accept,accept
+Qwen3-4B.jsonl,40,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,55,recover,6,accept,accept
+Qwen3-4B.jsonl,55,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,55,recover,7,accept,accept
+Qwen3-4B.jsonl,55,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,59,recover,6,review,review
+Qwen3-4B.jsonl,59,recover_gate,6,review,review
+Qwen3-4B.jsonl,59,recover,7,accept,accept
+Qwen3-4B.jsonl,59,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,12,none,6,accept,accept
+Qwen3-4B.jsonl,12,none_gate,6,accept,accept
+Qwen3-4B.jsonl,12,none,7,accept,accept
+Qwen3-4B.jsonl,12,none_gate,7,accept,accept
+Qwen3-4B.jsonl,39,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 328}","{""unit"": 328, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,39,none_gate,6,,"{""unit"": 328, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,39,none,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+Qwen3-4B.jsonl,39,none_gate,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+Qwen3-4B.jsonl,0,recover,6,accept,accept
+Qwen3-4B.jsonl,0,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,0,recover,7,accept,accept
+Qwen3-4B.jsonl,0,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,28,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 232}","{""unit"": 232, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,28,recover_gate,6,,"{""unit"": 232, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,28,recover,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+Qwen3-4B.jsonl,28,recover_gate,7,"{""area"": ""Lima"", ""unit"": 416}","{""area"": ""Lima"", ""unit"": 416}"
+Qwen3-4B.jsonl,38,dirty,6,"{""area"": ""Québec"", ""unit"": 188}","{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+Qwen3-4B.jsonl,38,dirty_gate,6,,"{""area"": ""Qu\u00e9bec"", ""unit"": 188}"
+Qwen3-4B.jsonl,38,dirty,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+Qwen3-4B.jsonl,38,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 613}","{""area"": ""Lima"", ""unit"": 613}"
+Qwen3-4B.jsonl,23,dirty,6,"{""area"": ""M\u00e1laga"", ""unit"": 141}","{""area"": ""Málaga"", ""unit"": 141}"
+Qwen3-4B.jsonl,23,dirty_gate,6,,"{""area"": ""Málaga"", ""unit"": 141}"
+Qwen3-4B.jsonl,23,dirty,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+Qwen3-4B.jsonl,23,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+Qwen3-4B.jsonl,66,recover,6,"50,734",50_734
+Qwen3-4B.jsonl,66,recover_gate,6,,50_734
+Qwen3-4B.jsonl,66,recover,7,603,603
+Qwen3-4B.jsonl,66,recover_gate,7,603,603
+Qwen3-4B.jsonl,63,none,6,"65,540","65,540"
+Qwen3-4B.jsonl,63,none_gate,6,"65,540","65,540"
+Qwen3-4B.jsonl,63,none,7,599,599
+Qwen3-4B.jsonl,63,none_gate,7,599,599
+Qwen3-4B.jsonl,45,none,6,accept,accept
+Qwen3-4B.jsonl,45,none_gate,6,accept,accept
+Qwen3-4B.jsonl,45,none,7,accept,accept
+Qwen3-4B.jsonl,45,none_gate,7,accept,accept
+Qwen3-4B.jsonl,11,dirty,6,accept,accept
+Qwen3-4B.jsonl,11,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,11,dirty,7,accept,accept
+Qwen3-4B.jsonl,11,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,45,recover,6,accept,accept
+Qwen3-4B.jsonl,45,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,45,recover,7,accept,accept
+Qwen3-4B.jsonl,45,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,27,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 567}","{""unit"": 567, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,27,none_gate,6,,"{""unit"": 567, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,27,none,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+Qwen3-4B.jsonl,27,none_gate,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+Qwen3-4B.jsonl,71,none,6,"78,649",78_649
+Qwen3-4B.jsonl,71,none_gate,6,,78_649
+Qwen3-4B.jsonl,71,none,7,679,679
+Qwen3-4B.jsonl,71,none_gate,7,679,679
+Qwen3-4B.jsonl,59,none,6,review,review
+Qwen3-4B.jsonl,59,none_gate,6,review,review
+Qwen3-4B.jsonl,59,none,7,accept,accept
+Qwen3-4B.jsonl,59,none_gate,7,accept,accept
+Qwen3-4B.jsonl,79,none,6,"83,225",83_225
+Qwen3-4B.jsonl,79,none_gate,6,,83_225
+Qwen3-4B.jsonl,79,none,7,835,835
+Qwen3-4B.jsonl,79,none_gate,7,835,835
+Qwen3-4B.jsonl,24,none,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+Qwen3-4B.jsonl,24,none_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+Qwen3-4B.jsonl,24,none,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+Qwen3-4B.jsonl,24,none_gate,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+Qwen3-4B.jsonl,44,dirty,6,review,review
+Qwen3-4B.jsonl,44,dirty_gate,6,review,review
+Qwen3-4B.jsonl,44,dirty,7,accept,accept
+Qwen3-4B.jsonl,44,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,25,dirty,6,"{""area"": ""Z\u00fcrich"", ""unit"": 126}","{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+Qwen3-4B.jsonl,25,dirty_gate,6,,"{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+Qwen3-4B.jsonl,25,dirty,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+Qwen3-4B.jsonl,25,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+Qwen3-4B.jsonl,25,recover,6,"{""area"": ""Z\u00fcrich"", ""unit"": 126}","{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+Qwen3-4B.jsonl,25,recover_gate,6,,"{""unit"": 126, ""area"": ""Z\u00fcrich""}"
+Qwen3-4B.jsonl,25,recover,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+Qwen3-4B.jsonl,25,recover_gate,7,"{""area"": ""Lima"", ""unit"": 792}","{""area"": ""Lima"", ""unit"": 792}"
+Qwen3-4B.jsonl,22,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 758}","{""unit"": 758, ""area"": ""Málaga""}"
+Qwen3-4B.jsonl,22,none_gate,6,,"{""unit"": 758, ""area"": ""Málaga""}"
+Qwen3-4B.jsonl,22,none,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+Qwen3-4B.jsonl,22,none_gate,7,"{""area"": ""Lima"", ""unit"": 103}","{""area"": ""Lima"", ""unit"": 103}"
+Qwen3-4B.jsonl,54,dirty,6,review,review
+Qwen3-4B.jsonl,54,dirty_gate,6,review,review
+Qwen3-4B.jsonl,54,dirty,7,accept,accept
+Qwen3-4B.jsonl,54,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,13,dirty,6,accept,accept
+Qwen3-4B.jsonl,13,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,13,dirty,7,accept,accept
+Qwen3-4B.jsonl,13,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,43,recover,6,review,accept
+Qwen3-4B.jsonl,43,recover_gate,6,,accept
+Qwen3-4B.jsonl,43,recover,7,accept,accept
+Qwen3-4B.jsonl,43,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,12,recover,6,accept,accept
+Qwen3-4B.jsonl,12,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,12,recover,7,accept,accept
+Qwen3-4B.jsonl,12,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,64,recover,6,"90,939",90_939
+Qwen3-4B.jsonl,64,recover_gate,6,,90_939
+Qwen3-4B.jsonl,64,recover,7,817,817
+Qwen3-4B.jsonl,64,recover_gate,7,817,817
+Qwen3-4B.jsonl,65,dirty,6,"67,466","67,466"
+Qwen3-4B.jsonl,65,dirty_gate,6,"67,466","67,466"
+Qwen3-4B.jsonl,65,dirty,7,834,834
+Qwen3-4B.jsonl,65,dirty_gate,7,834,834
+Qwen3-4B.jsonl,79,recover,6,"83,225",83_225
+Qwen3-4B.jsonl,79,recover_gate,6,,83_225
+Qwen3-4B.jsonl,79,recover,7,835,835
+Qwen3-4B.jsonl,79,recover_gate,7,835,835
+Qwen3-4B.jsonl,56,none,6,review,accept
+Qwen3-4B.jsonl,56,none_gate,6,,accept
+Qwen3-4B.jsonl,56,none,7,review,review
+Qwen3-4B.jsonl,56,none_gate,7,review,review
+Qwen3-4B.jsonl,18,none,6,accept,accept
+Qwen3-4B.jsonl,18,none_gate,6,accept,accept
+Qwen3-4B.jsonl,18,none,7,accept,accept
+Qwen3-4B.jsonl,18,none_gate,7,accept,accept
+Qwen3-4B.jsonl,35,recover,6,"{""area"": ""Z\u00fcrich"", ""unit"": 794}","{""unit"": 794, ""area"": ""Zürich""}"
+Qwen3-4B.jsonl,35,recover_gate,6,,"{""unit"": 794, ""area"": ""Zürich""}"
+Qwen3-4B.jsonl,35,recover,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+Qwen3-4B.jsonl,35,recover_gate,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+Qwen3-4B.jsonl,72,none,6,"70,258","70,258"
+Qwen3-4B.jsonl,72,none_gate,6,"70,258","70,258"
+Qwen3-4B.jsonl,72,none,7,667,667
+Qwen3-4B.jsonl,72,none_gate,7,667,667
+Qwen3-4B.jsonl,43,none,6,review,accept
+Qwen3-4B.jsonl,43,none_gate,6,,accept
+Qwen3-4B.jsonl,43,none,7,accept,accept
+Qwen3-4B.jsonl,43,none_gate,7,accept,accept
+Qwen3-4B.jsonl,68,recover,6,"88,623",88_623
+Qwen3-4B.jsonl,68,recover_gate,6,,88_623
+Qwen3-4B.jsonl,68,recover,7,827,827
+Qwen3-4B.jsonl,68,recover_gate,7,827,827
+Qwen3-4B.jsonl,60,dirty,6,"64,206","64,206"
+Qwen3-4B.jsonl,60,dirty_gate,6,"64,206","64,206"
+Qwen3-4B.jsonl,60,dirty,7,413,413
+Qwen3-4B.jsonl,60,dirty_gate,7,413,413
+Qwen3-4B.jsonl,4,recover,6,accept,accept
+Qwen3-4B.jsonl,4,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,4,recover,7,accept,accept
+Qwen3-4B.jsonl,4,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,16,dirty,6,accept,review
+Qwen3-4B.jsonl,16,dirty_gate,6,,review
+Qwen3-4B.jsonl,16,dirty,7,accept,accept
+Qwen3-4B.jsonl,16,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,37,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+Qwen3-4B.jsonl,37,dirty_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 551}","{""area"": ""\u6210\u90fd"", ""unit"": 551}"
+Qwen3-4B.jsonl,37,dirty,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+Qwen3-4B.jsonl,37,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 582}","{""area"": ""Lima"", ""unit"": 582}"
+Qwen3-4B.jsonl,13,recover,6,accept,accept
+Qwen3-4B.jsonl,13,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,13,recover,7,accept,accept
+Qwen3-4B.jsonl,13,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,35,dirty,6,"{""area"": ""Z\u00fcrich"", ""unit"": 794}","{""unit"": 794, ""area"": ""Zürich""}"
+Qwen3-4B.jsonl,35,dirty_gate,6,,"{""unit"": 794, ""area"": ""Zürich""}"
+Qwen3-4B.jsonl,35,dirty,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+Qwen3-4B.jsonl,35,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+Qwen3-4B.jsonl,11,none,6,accept,accept
+Qwen3-4B.jsonl,11,none_gate,6,accept,accept
+Qwen3-4B.jsonl,11,none,7,accept,accept
+Qwen3-4B.jsonl,11,none_gate,7,accept,accept
+Qwen3-4B.jsonl,54,recover,6,review,review
+Qwen3-4B.jsonl,54,recover_gate,6,review,review
+Qwen3-4B.jsonl,54,recover,7,accept,accept
+Qwen3-4B.jsonl,54,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,46,none,6,review,accept
+Qwen3-4B.jsonl,46,none_gate,6,,accept
+Qwen3-4B.jsonl,46,none,7,accept,accept
+Qwen3-4B.jsonl,46,none_gate,7,accept,accept
+Qwen3-4B.jsonl,77,recover,6,"37,075",37_075
+Qwen3-4B.jsonl,77,recover_gate,6,,37_075
+Qwen3-4B.jsonl,77,recover,7,579,579
+Qwen3-4B.jsonl,77,recover_gate,7,579,579
+Qwen3-4B.jsonl,10,dirty,6,accept,review
+Qwen3-4B.jsonl,10,dirty_gate,6,,review
+Qwen3-4B.jsonl,10,dirty,7,accept,accept
+Qwen3-4B.jsonl,10,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,32,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 605}","{""unit"": 605, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,32,recover_gate,6,,"{""unit"": 605, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,32,recover,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+Qwen3-4B.jsonl,32,recover_gate,7,"{""area"": ""Lima"", ""unit"": 505}","{""area"": ""Lima"", ""unit"": 505}"
+Qwen3-4B.jsonl,14,recover,6,accept,accept
+Qwen3-4B.jsonl,14,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,14,recover,7,accept,accept
+Qwen3-4B.jsonl,14,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,44,none,6,review,review
+Qwen3-4B.jsonl,44,none_gate,6,review,review
+Qwen3-4B.jsonl,44,none,7,accept,accept
+Qwen3-4B.jsonl,44,none_gate,7,accept,accept
+Qwen3-4B.jsonl,63,dirty,6,"65,540","65,540"
+Qwen3-4B.jsonl,63,dirty_gate,6,"65,540","65,540"
+Qwen3-4B.jsonl,63,dirty,7,599,599
+Qwen3-4B.jsonl,63,dirty_gate,7,599,599
+Qwen3-4B.jsonl,79,dirty,6,"83,225",83_225
+Qwen3-4B.jsonl,79,dirty_gate,6,,83_225
+Qwen3-4B.jsonl,79,dirty,7,835,835
+Qwen3-4B.jsonl,79,dirty_gate,7,835,835
+Qwen3-4B.jsonl,46,recover,6,review,accept
+Qwen3-4B.jsonl,46,recover_gate,6,,accept
+Qwen3-4B.jsonl,46,recover,7,accept,accept
+Qwen3-4B.jsonl,46,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,73,dirty,6,"24,443","24,443"
+Qwen3-4B.jsonl,73,dirty_gate,6,"24,443","24,443"
+Qwen3-4B.jsonl,73,dirty,7,401,401
+Qwen3-4B.jsonl,73,dirty_gate,7,401,401
+Qwen3-4B.jsonl,3,dirty,6,accept,accept
+Qwen3-4B.jsonl,3,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,3,dirty,7,accept,accept
+Qwen3-4B.jsonl,3,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,19,none,6,accept,accept
+Qwen3-4B.jsonl,19,none_gate,6,accept,accept
+Qwen3-4B.jsonl,19,none,7,accept,accept
+Qwen3-4B.jsonl,19,none_gate,7,accept,accept
+Qwen3-4B.jsonl,2,recover,6,accept,review
+Qwen3-4B.jsonl,2,recover_gate,6,,review
+Qwen3-4B.jsonl,2,recover,7,accept,accept
+Qwen3-4B.jsonl,2,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,65,recover,6,"67,466","67,466"
+Qwen3-4B.jsonl,65,recover_gate,6,"67,466","67,466"
+Qwen3-4B.jsonl,65,recover,7,834,834
+Qwen3-4B.jsonl,65,recover_gate,7,834,834
+Qwen3-4B.jsonl,74,dirty,6,"77,773",77_773
+Qwen3-4B.jsonl,74,dirty_gate,6,,77_773
+Qwen3-4B.jsonl,74,dirty,7,723,723
+Qwen3-4B.jsonl,74,dirty_gate,7,723,723
+Qwen3-4B.jsonl,62,none,6,"13,447","13,447"
+Qwen3-4B.jsonl,62,none_gate,6,"13,447","13,447"
+Qwen3-4B.jsonl,62,none,7,845,845
+Qwen3-4B.jsonl,62,none_gate,7,845,845
+Qwen3-4B.jsonl,39,recover,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 328}","{""unit"": 328, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,39,recover_gate,6,,"{""unit"": 328, ""area"": ""Québec""}"
+Qwen3-4B.jsonl,39,recover,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+Qwen3-4B.jsonl,39,recover_gate,7,"{""area"": ""Lima"", ""unit"": 118}","{""area"": ""Lima"", ""unit"": 118}"
+Qwen3-4B.jsonl,64,dirty,6,"90,939",90_939
+Qwen3-4B.jsonl,64,dirty_gate,6,,90_939
+Qwen3-4B.jsonl,64,dirty,7,817,817
+Qwen3-4B.jsonl,64,dirty_gate,7,817,817
+Qwen3-4B.jsonl,61,none,6,"55,897","55,897"
+Qwen3-4B.jsonl,61,none_gate,6,"55,897","55,897"
+Qwen3-4B.jsonl,61,none,7,578,578
+Qwen3-4B.jsonl,61,none_gate,7,578,578
+Qwen3-4B.jsonl,18,recover,6,accept,accept
+Qwen3-4B.jsonl,18,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,18,recover,7,accept,accept
+Qwen3-4B.jsonl,18,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,27,recover,6,"{""area"": ""M\u00e1laga"", ""unit"": 567}","{""unit"": 567, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,27,recover_gate,6,,"{""unit"": 567, ""area"": ""M\u00e1laga""}"
+Qwen3-4B.jsonl,27,recover,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+Qwen3-4B.jsonl,27,recover_gate,7,"{""area"": ""Lima"", ""unit"": 771}","{""area"": ""Lima"", ""unit"": 771}"
+Qwen3-4B.jsonl,8,recover,6,accept,accept
+Qwen3-4B.jsonl,8,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,8,recover,7,accept,accept
+Qwen3-4B.jsonl,8,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,5,none,6,accept,accept
+Qwen3-4B.jsonl,5,none_gate,6,accept,accept
+Qwen3-4B.jsonl,5,none,7,accept,accept
+Qwen3-4B.jsonl,5,none_gate,7,accept,accept
+Qwen3-4B.jsonl,64,none,6,"90,939",90_939
+Qwen3-4B.jsonl,64,none_gate,6,,90_939
+Qwen3-4B.jsonl,64,none,7,817,817
+Qwen3-4B.jsonl,64,none_gate,7,817,817
+Qwen3-4B.jsonl,63,recover,6,"65,540","65,540"
+Qwen3-4B.jsonl,63,recover_gate,6,"65,540","65,540"
+Qwen3-4B.jsonl,63,recover,7,599,599
+Qwen3-4B.jsonl,63,recover_gate,7,599,599
+Qwen3-4B.jsonl,43,dirty,6,review,accept
+Qwen3-4B.jsonl,43,dirty_gate,6,,accept
+Qwen3-4B.jsonl,43,dirty,7,accept,accept
+Qwen3-4B.jsonl,43,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,57,dirty,6,accept,accept
+Qwen3-4B.jsonl,57,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,57,dirty,7,accept,accept
+Qwen3-4B.jsonl,57,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,4,dirty,6,accept,accept
+Qwen3-4B.jsonl,4,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,4,dirty,7,accept,accept
+Qwen3-4B.jsonl,4,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,49,none,6,review,review
+Qwen3-4B.jsonl,49,none_gate,6,review,review
+Qwen3-4B.jsonl,49,none,7,accept,accept
+Qwen3-4B.jsonl,49,none_gate,7,accept,accept
+Qwen3-4B.jsonl,70,recover,6,"84,992",84_992
+Qwen3-4B.jsonl,70,recover_gate,6,,84_992
+Qwen3-4B.jsonl,70,recover,7,895,895
+Qwen3-4B.jsonl,70,recover_gate,7,895,895
+Qwen3-4B.jsonl,67,recover,6,"93,206","93,206"
+Qwen3-4B.jsonl,67,recover_gate,6,"93,206","93,206"
+Qwen3-4B.jsonl,67,recover,7,250,250
+Qwen3-4B.jsonl,67,recover_gate,7,250,250
+Qwen3-4B.jsonl,41,dirty,6,accept,accept
+Qwen3-4B.jsonl,41,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,41,dirty,7,accept,accept
+Qwen3-4B.jsonl,41,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,62,recover,6,"13,447","13,447"
+Qwen3-4B.jsonl,62,recover_gate,6,"13,447","13,447"
+Qwen3-4B.jsonl,62,recover,7,845,845
+Qwen3-4B.jsonl,62,recover_gate,7,845,845
+Qwen3-4B.jsonl,35,none,6,"{""area"": ""Z\u00fcrich"", ""unit"": 794}","{""unit"": 794, ""area"": ""Zürich""}"
+Qwen3-4B.jsonl,35,none_gate,6,,"{""unit"": 794, ""area"": ""Zürich""}"
+Qwen3-4B.jsonl,35,none,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+Qwen3-4B.jsonl,35,none_gate,7,"{""area"": ""Lima"", ""unit"": 535}","{""area"": ""Lima"", ""unit"": 535}"
+Qwen3-4B.jsonl,26,recover,6,"{""area"": ""Z\u00fcrich"", ""unit"": 633}","{""area"": ""Zürich"", ""unit"": 633}"
+Qwen3-4B.jsonl,26,recover_gate,6,,"{""area"": ""Zürich"", ""unit"": 633}"
+Qwen3-4B.jsonl,26,recover,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+Qwen3-4B.jsonl,26,recover_gate,7,"{""area"": ""Lima"", ""unit"": 779}","{""area"": ""Lima"", ""unit"": 779}"
+Qwen3-4B.jsonl,17,none,6,accept,review
+Qwen3-4B.jsonl,17,none_gate,6,,review
+Qwen3-4B.jsonl,17,none,7,accept,accept
+Qwen3-4B.jsonl,17,none_gate,7,accept,accept
+Qwen3-4B.jsonl,15,recover,6,accept,accept
+Qwen3-4B.jsonl,15,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,15,recover,7,accept,accept
+Qwen3-4B.jsonl,15,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,2,dirty,6,accept,review
+Qwen3-4B.jsonl,2,dirty_gate,6,,review
+Qwen3-4B.jsonl,2,dirty,7,accept,accept
+Qwen3-4B.jsonl,2,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,68,dirty,6,"88,623",88_623
+Qwen3-4B.jsonl,68,dirty_gate,6,,88_623
+Qwen3-4B.jsonl,68,dirty,7,827,827
+Qwen3-4B.jsonl,68,dirty_gate,7,827,827
+Qwen3-4B.jsonl,72,dirty,6,"70,258","70,258"
+Qwen3-4B.jsonl,72,dirty_gate,6,"70,258","70,258"
+Qwen3-4B.jsonl,72,dirty,7,667,667
+Qwen3-4B.jsonl,72,dirty_gate,7,667,667
+Qwen3-4B.jsonl,69,none,6,"6,027",6_027
+Qwen3-4B.jsonl,69,none_gate,6,,6_027
+Qwen3-4B.jsonl,69,none,7,846,846
+Qwen3-4B.jsonl,69,none_gate,7,846,846
+Qwen3-4B.jsonl,15,none,6,accept,accept
+Qwen3-4B.jsonl,15,none_gate,6,accept,accept
+Qwen3-4B.jsonl,15,none,7,accept,accept
+Qwen3-4B.jsonl,15,none_gate,7,accept,accept
+Qwen3-4B.jsonl,48,dirty,6,accept,review
+Qwen3-4B.jsonl,48,dirty_gate,6,,review
+Qwen3-4B.jsonl,48,dirty,7,accept,accept
+Qwen3-4B.jsonl,48,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,24,dirty,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+Qwen3-4B.jsonl,24,dirty_gate,6,"{""area"": ""\u6210\u90fd"", ""unit"": 222}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+Qwen3-4B.jsonl,24,dirty,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+Qwen3-4B.jsonl,24,dirty_gate,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+Qwen3-4B.jsonl,75,dirty,6,"91,718","91,718"
+Qwen3-4B.jsonl,75,dirty_gate,6,"91,718","91,718"
+Qwen3-4B.jsonl,75,dirty,7,896,896
+Qwen3-4B.jsonl,75,dirty_gate,7,896,896
+Qwen3-4B.jsonl,73,recover,6,"24,443","24,443"
+Qwen3-4B.jsonl,73,recover_gate,6,"24,443","24,443"
+Qwen3-4B.jsonl,73,recover,7,401,401
+Qwen3-4B.jsonl,73,recover_gate,7,401,401
+Qwen3-4B.jsonl,17,dirty,6,accept,review
+Qwen3-4B.jsonl,17,dirty_gate,6,,review
+Qwen3-4B.jsonl,17,dirty,7,accept,accept
+Qwen3-4B.jsonl,17,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,30,recover,6,"{""area"": ""\u6210\u90fd"", ""unit"": 786}","{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+Qwen3-4B.jsonl,30,recover_gate,6,,"{""unit"": 786, ""area"": ""\u6210\u90fd""}"
+Qwen3-4B.jsonl,30,recover,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+Qwen3-4B.jsonl,30,recover_gate,7,"{""area"": ""Lima"", ""unit"": 265}","{""area"": ""Lima"", ""unit"": 265}"
+Qwen3-4B.jsonl,51,none,6,accept,accept
+Qwen3-4B.jsonl,51,none_gate,6,accept,accept
+Qwen3-4B.jsonl,51,none,7,accept,accept
+Qwen3-4B.jsonl,51,none_gate,7,accept,accept
+Qwen3-4B.jsonl,47,dirty,6,accept,accept
+Qwen3-4B.jsonl,47,dirty_gate,6,accept,accept
+Qwen3-4B.jsonl,47,dirty,7,accept,accept
+Qwen3-4B.jsonl,47,dirty_gate,7,accept,accept
+Qwen3-4B.jsonl,53,none,6,accept,accept
+Qwen3-4B.jsonl,53,none_gate,6,accept,accept
+Qwen3-4B.jsonl,53,none,7,accept,accept
+Qwen3-4B.jsonl,53,none_gate,7,accept,accept
+Qwen3-4B.jsonl,6,recover,6,accept,accept
+Qwen3-4B.jsonl,6,recover_gate,6,accept,accept
+Qwen3-4B.jsonl,6,recover,7,accept,accept
+Qwen3-4B.jsonl,6,recover_gate,7,accept,accept
+Qwen3-4B.jsonl,33,none,6,"{""area"": ""Qu\u00e9bec"", ""unit"": 169}","{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+Qwen3-4B.jsonl,33,none_gate,6,,"{""unit"": 169, ""area"": ""Qu\u00e9bec""}"
+Qwen3-4B.jsonl,33,none,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+Qwen3-4B.jsonl,33,none_gate,7,"{""area"": ""Lima"", ""unit"": 133}","{""area"": ""Lima"", ""unit"": 133}"
+Qwen3-4B.jsonl,24,recover,6,"{""unit"": 222, ""area"": ""\u6210\u90fd""}","{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+Qwen3-4B.jsonl,24,recover_gate,6,,"{""area"": ""\u6210\u90fd"", ""unit"": 222}"
+Qwen3-4B.jsonl,24,recover,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+Qwen3-4B.jsonl,24,recover_gate,7,"{""area"": ""Lima"", ""unit"": 407}","{""area"": ""Lima"", ""unit"": 407}"
+Qwen3-4B.jsonl,1,none,6,accept,accept
+Qwen3-4B.jsonl,1,none_gate,6,accept,accept
+Qwen3-4B.jsonl,1,none,7,accept,accept
+Qwen3-4B.jsonl,1,none_gate,7,accept,accept
+Qwen3-4B.jsonl,23,none,6,"{""area"": ""M\u00e1laga"", ""unit"": 141}","{""area"": ""Málaga"", ""unit"": 141}"
+Qwen3-4B.jsonl,23,none_gate,6,,"{""area"": ""Málaga"", ""unit"": 141}"
+Qwen3-4B.jsonl,23,none,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+Qwen3-4B.jsonl,23,none_gate,7,"{""area"": ""Lima"", ""unit"": 466}","{""area"": ""Lima"", ""unit"": 466}"
+Qwen3-4B.jsonl,55,none,6,accept,accept
+Qwen3-4B.jsonl,55,none_gate,6,accept,accept
+Qwen3-4B.jsonl,55,none,7,accept,accept
+Qwen3-4B.jsonl,55,none_gate,7,accept,accept
+Qwen3-4B.jsonl,9,dirty,6,accept,review
+Qwen3-4B.jsonl,9,dirty_gate,6,,review
+Qwen3-4B.jsonl,9,dirty,7,accept,accept
+Qwen3-4B.jsonl,9,dirty_gate,7,accept,accept

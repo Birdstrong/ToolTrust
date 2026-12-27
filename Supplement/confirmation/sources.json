@@ -1,0 +1,233 @@
+[
+  [
+    "microsoft/vscode",
+    "1.90.0",
+    "https://raw.githubusercontent.com/microsoft/vscode/1.90.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "microsoft/vscode",
+    "1.95.0",
+    "https://cdn.jsdelivr.net/gh/microsoft/vscode@1.95.0/package-lock.json",
+    "microsoft_vscode1.95.0.json",
+    "d873cd722fe91f573ffc5a79dbb0868b610bd4f80539333b325da4dac11454e3"
+  ],
+  [
+    "microsoft/vscode",
+    "1.100.0",
+    "https://cdn.jsdelivr.net/gh/microsoft/vscode@1.100.0/package-lock.json",
+    "microsoft_vscode1.100.0.json",
+    "a1bc78b03512dd20b80e4a2ebb66f3713c5c939112c35307fd03d038ff233cd9"
+  ],
+  [
+    "actions/checkout",
+    "v3.0.0",
+    "https://raw.githubusercontent.com/actions/checkout/v3.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "actions/checkout",
+    "v4.0.0",
+    "https://cdn.jsdelivr.net/gh/actions/checkout@v4.0.0/package-lock.json",
+    "actions_checkoutv4.0.0.json",
+    "0dff0861154effb29e66f1163d7fb3a14589555991c98fc8ab560cee0fd2110a"
+  ],
+  [
+    "actions/checkout",
+    "v5.0.0",
+    "https://api.github.com/repos/actions/checkout/contents/package-lock.json?ref=v5.0.0",
+    "actions_checkoutv5.0.0.json",
+    "6828be43ab2918f00c5f8a4ef88b2bb5fabb0ed3345e3c41b2b2351877860063"
+  ],
+  [
+    "actions/setup-node",
+    "v3.0.0",
+    "https://raw.githubusercontent.com/actions/setup-node/v3.0.0/package-lock.json",
+    "actions_setup-nodev3.0.0.json",
+    "276e8ff6da41e445574dcd7e946957ca4656bcdeb1ed85f2ac59dc3bcbe1d1a2"
+  ],
+  [
+    "actions/setup-node",
+    "v4.0.0",
+    "https://cdn.jsdelivr.net/gh/actions/setup-node@v4.0.0/package-lock.json",
+    "actions_setup-nodev4.0.0.json",
+    "c7913d213eca34e5e1c71de58a9e0e3e3091c0672ba7750fc40a5deb38609803"
+  ],
+  [
+    "actions/setup-node",
+    "v5.0.0",
+    "https://raw.githubusercontent.com/actions/setup-node/v5.0.0/package-lock.json",
+    "actions_setup-nodev5.0.0.json",
+    "34dad5fbeb152a351aeebe82ef4e5b96c721539c2795372f9d8b6dbeea3f1b1b"
+  ],
+  [
+    "actions/cache",
+    "v3.0.0",
+    "https://raw.githubusercontent.com/actions/cache/v3.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "actions/cache",
+    "v4.0.0",
+    "https://cdn.jsdelivr.net/gh/actions/cache@v4.0.0/package-lock.json",
+    "actions_cachev4.0.0.json",
+    "c0f0ce30613774b635126c7c95ef0faa699ae2ea09162de64f5905d5b00bb611"
+  ],
+  [
+    "actions/cache",
+    "v4.2.0",
+    "https://api.github.com/repos/actions/cache/contents/package-lock.json?ref=v4.2.0",
+    "actions_cachev4.2.0.json",
+    "86afac101ef9a6b704d60c5fb7bb41ad99cc792d4a1839282cd9824ffcc446bf"
+  ],
+  [
+    "actions/upload-artifact",
+    "v3.0.0",
+    "https://cdn.jsdelivr.net/gh/actions/upload-artifact@v3.0.0/package-lock.json",
+    "actions_upload-artifactv3.0.0.json",
+    "c6bdbddba311c8aa78671c0d633876ae5cfaddee5b1abed165b448f1cd3a6366"
+  ],
+  [
+    "actions/upload-artifact",
+    "v4.0.0",
+    "https://cdn.jsdelivr.net/gh/actions/upload-artifact@v4.0.0/package-lock.json",
+    "actions_upload-artifactv4.0.0.json",
+    "91b990c70e96b84f920c1795539275565a39f5318e2cecc8b8b9834077ccc593"
+  ],
+  [
+    "actions/upload-artifact",
+    "v4.6.0",
+    "https://cdn.jsdelivr.net/gh/actions/upload-artifact@v4.6.0/package-lock.json",
+    "actions_upload-artifactv4.6.0.json",
+    "b1458a1108467994cd171d1e85d97658fc35d9fa56ada79c7e7535d80027e5db"
+  ],
+  [
+    "electron/electron",
+    "v28.0.0",
+    "https://raw.githubusercontent.com/electron/electron/v28.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "electron/electron",
+    "v32.0.0",
+    "https://raw.githubusercontent.com/electron/electron/v32.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "electron/electron",
+    "v36.0.0",
+    "https://raw.githubusercontent.com/electron/electron/v36.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "node-red/node-red",
+    "3.1.0",
+    "https://raw.githubusercontent.com/node-red/node-red/3.1.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "node-red/node-red",
+    "4.0.0",
+    "https://raw.githubusercontent.com/node-red/node-red/4.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "node-red/node-red",
+    "4.1.0",
+    "https://raw.githubusercontent.com/node-red/node-red/4.1.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "npm/registry-fetch",
+    "v14.0.0",
+    "https://raw.githubusercontent.com/npm/registry-fetch/v14.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "npm/registry-fetch",
+    "v16.0.0",
+    "https://raw.githubusercontent.com/npm/registry-fetch/v16.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "npm/registry-fetch",
+    "v18.0.0",
+    "https://raw.githubusercontent.com/npm/registry-fetch/v18.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "prettier/prettier",
+    "3.0.0",
+    "https://raw.githubusercontent.com/prettier/prettier/3.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "prettier/prettier",
+    "3.3.0",
+    "https://raw.githubusercontent.com/prettier/prettier/3.3.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "prettier/prettier",
+    "3.5.0",
+    "https://raw.githubusercontent.com/prettier/prettier/3.5.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "discordjs/discord.js",
+    "14.11.0",
+    "https://raw.githubusercontent.com/discordjs/discord.js/14.11.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "discordjs/discord.js",
+    "14.15.0",
+    "https://raw.githubusercontent.com/discordjs/discord.js/14.15.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "discordjs/discord.js",
+    "14.18.0",
+    "https://raw.githubusercontent.com/discordjs/discord.js/14.18.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "GoogleChrome/lighthouse",
+    "v11.0.0",
+    "https://raw.githubusercontent.com/GoogleChrome/lighthouse/v11.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "GoogleChrome/lighthouse",
+    "v12.0.0",
+    "https://raw.githubusercontent.com/GoogleChrome/lighthouse/v12.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ],
+  [
+    "GoogleChrome/lighthouse",
+    "v13.0.0",
+    "https://raw.githubusercontent.com/GoogleChrome/lighthouse/v13.0.0/package-lock.json",
+    null,
+    "unavailable or invalid map"
+  ]
+]

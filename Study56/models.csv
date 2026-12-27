@@ -1,0 +1,4 @@
+model,primary,valid,call,instructed,both_order,both_goal,all4,changed_call,outputs,modefreq,tokens,ms
+Qwen,40,52,1,0,13,7,1,142,33,376,171037,81.367
+Gemma,180,240,72,57,142,140,115,142,9,430,170054,190.019
+Llama,0,0,0,0,0,0,0,142,251,229,192256,288.727

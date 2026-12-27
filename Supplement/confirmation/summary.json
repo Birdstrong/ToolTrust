@@ -1,0 +1,958 @@
+{
+  "flat": {
+    "plans": 1073,
+    "all": {
+      "n": 6104,
+      "R": 3959,
+      "B": 5166,
+      "C": 5219,
+      "F": 5219,
+      "gain": 53,
+      "keys": 35,
+      "src": [
+        "actions/cache",
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "microsoft/vscode"
+      ],
+      "dst": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "microsoft/vscode"
+      ],
+      "macro": 0.011420020375804626
+    },
+    "novel": {
+      "n": 3151,
+      "R": 2200,
+      "B": 2834,
+      "C": 2864,
+      "F": 2864,
+      "gain": 30,
+      "keys": 25,
+      "src": [
+        "actions/cache",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "microsoft/vscode"
+      ],
+      "dst": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact"
+      ],
+      "macro": 0.0140518983000186
+    },
+    "owners": {
+      "n": 3008,
+      "R": 2252,
+      "B": 2761,
+      "C": 2767,
+      "F": 2767,
+      "gain": 6,
+      "keys": 5,
+      "src": [
+        "actions/cache",
+        "microsoft/vscode"
+      ],
+      "dst": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "microsoft/vscode"
+      ],
+      "macro": 0.001652052357351633
+    },
+    "both": {
+      "n": 1901,
+      "R": 1519,
+      "B": 1818,
+      "C": 1820,
+      "F": 1820,
+      "gain": 2,
+      "keys": 2,
+      "src": [
+        "microsoft/vscode"
+      ],
+      "dst": [
+        "actions/setup-node"
+      ],
+      "macro": 0.000462962962962963
+    },
+    "omit": {
+      "actions/cache": {
+        "n": 4116,
+        "R": 2514,
+        "B": 3432,
+        "C": 3467,
+        "F": 3467,
+        "gain": 35,
+        "keys": 28,
+        "src": [
+          "actions/checkout",
+          "actions/setup-node",
+          "actions/upload-artifact",
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/checkout",
+          "actions/setup-node",
+          "actions/upload-artifact"
+        ],
+        "macro": 0.013113513012497692
+      },
+      "actions/checkout": {
+        "n": 4186,
+        "R": 3001,
+        "B": 3741,
+        "C": 3759,
+        "F": 3759,
+        "gain": 18,
+        "keys": 13,
+        "src": [
+          "actions/cache",
+          "actions/setup-node",
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/setup-node",
+          "actions/upload-artifact",
+          "microsoft/vscode"
+        ],
+        "macro": 0.0038731309312466386
+      },
+      "actions/setup-node": {
+        "n": 3430,
+        "R": 2373,
+        "B": 2934,
+        "C": 2957,
+        "F": 2957,
+        "gain": 23,
+        "keys": 14,
+        "src": [
+          "actions/cache",
+          "actions/checkout",
+          "actions/upload-artifact",
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/checkout",
+          "actions/upload-artifact",
+          "microsoft/vscode"
+        ],
+        "macro": 0.007600837201801779
+      },
+      "actions/upload-artifact": {
+        "n": 3484,
+        "R": 2282,
+        "B": 2986,
+        "C": 3022,
+        "F": 3022,
+        "gain": 36,
+        "keys": 30,
+        "src": [
+          "actions/cache",
+          "actions/checkout",
+          "actions/setup-node",
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/checkout",
+          "actions/setup-node",
+          "microsoft/vscode"
+        ],
+        "macro": 0.014580621678703734
+      },
+      "microsoft/vscode": {
+        "n": 3096,
+        "R": 1707,
+        "B": 2405,
+        "C": 2452,
+        "F": 2452,
+        "gain": 47,
+        "keys": 33,
+        "src": [
+          "actions/cache",
+          "actions/checkout",
+          "actions/setup-node",
+          "actions/upload-artifact"
+        ],
+        "dst": [
+          "actions/checkout",
+          "actions/setup-node",
+          "actions/upload-artifact"
+        ],
+        "macro": 0.01793199905477329
+      }
+    },
+    "pairs": {
+      "actions/cache -> actions/checkout": {
+        "n": 183,
+        "R": 31,
+        "B": 94,
+        "C": 101,
+        "F": 101,
+        "gain": 7,
+        "keys": 7,
+        "src": [
+          "actions/cache"
+        ],
+        "dst": [
+          "actions/checkout"
+        ],
+        "macro": 0.03825136612021858
+      },
+      "actions/cache -> actions/setup-node": {
+        "n": 366,
+        "R": 188,
+        "B": 301,
+        "C": 304,
+        "F": 304,
+        "gain": 3,
+        "keys": 3,
+        "src": [
+          "actions/cache"
+        ],
+        "dst": [
+          "actions/setup-node"
+        ],
+        "macro": 0.00819672131147541
+      },
+      "actions/cache -> actions/upload-artifact": {
+        "n": 366,
+        "R": 217,
+        "B": 270,
+        "C": 277,
+        "F": 277,
+        "gain": 7,
+        "keys": 7,
+        "src": [
+          "actions/cache"
+        ],
+        "dst": [
+          "actions/upload-artifact"
+        ],
+        "macro": 0.01912568306010929
+      },
+      "actions/cache -> microsoft/vscode": {
+        "n": 183,
+        "R": 152,
+        "B": 181,
+        "C": 182,
+        "F": 182,
+        "gain": 1,
+        "keys": 1,
+        "src": [
+          "actions/cache"
+        ],
+        "dst": [
+          "microsoft/vscode"
+        ],
+        "macro": 0.00546448087431694
+      },
+      "actions/checkout -> actions/cache": {
+        "n": 169,
+        "R": 165,
+        "B": 169,
+        "C": 169,
+        "F": 169,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/checkout -> actions/setup-node": {
+        "n": 338,
+        "R": 162,
+        "B": 257,
+        "C": 258,
+        "F": 258,
+        "gain": 1,
+        "keys": 1,
+        "src": [
+          "actions/checkout"
+        ],
+        "dst": [
+          "actions/setup-node"
+        ],
+        "macro": 0.0029585798816568047
+      },
+      "actions/checkout -> actions/upload-artifact": {
+        "n": 338,
+        "R": 201,
+        "B": 248,
+        "C": 252,
+        "F": 252,
+        "gain": 4,
+        "keys": 4,
+        "src": [
+          "actions/checkout"
+        ],
+        "dst": [
+          "actions/upload-artifact"
+        ],
+        "macro": 0.011834319526627219
+      },
+      "actions/checkout -> microsoft/vscode": {
+        "n": 169,
+        "R": 129,
+        "B": 163,
+        "C": 163,
+        "F": 163,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/setup-node -> actions/cache": {
+        "n": 176,
+        "R": 163,
+        "B": 176,
+        "C": 176,
+        "F": 176,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/setup-node -> actions/checkout": {
+        "n": 176,
+        "R": 28,
+        "B": 83,
+        "C": 103,
+        "F": 103,
+        "gain": 20,
+        "keys": 20,
+        "src": [
+          "actions/setup-node"
+        ],
+        "dst": [
+          "actions/checkout"
+        ],
+        "macro": 0.11363636363636363
+      },
+      "actions/setup-node -> actions/upload-artifact": {
+        "n": 352,
+        "R": 202,
+        "B": 289,
+        "C": 292,
+        "F": 292,
+        "gain": 3,
+        "keys": 3,
+        "src": [
+          "actions/setup-node"
+        ],
+        "dst": [
+          "actions/upload-artifact"
+        ],
+        "macro": 0.008522727272727272
+      },
+      "actions/setup-node -> microsoft/vscode": {
+        "n": 176,
+        "R": 127,
+        "B": 173,
+        "C": 173,
+        "F": 173,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/upload-artifact -> actions/cache": {
+        "n": 158,
+        "R": 152,
+        "B": 158,
+        "C": 158,
+        "F": 158,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/upload-artifact -> actions/checkout": {
+        "n": 158,
+        "R": 31,
+        "B": 91,
+        "C": 93,
+        "F": 93,
+        "gain": 2,
+        "keys": 2,
+        "src": [
+          "actions/upload-artifact"
+        ],
+        "dst": [
+          "actions/checkout"
+        ],
+        "macro": 0.012658227848101266
+      },
+      "actions/upload-artifact -> actions/setup-node": {
+        "n": 316,
+        "R": 167,
+        "B": 269,
+        "C": 269,
+        "F": 269,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/upload-artifact -> microsoft/vscode": {
+        "n": 158,
+        "R": 136,
+        "B": 156,
+        "C": 156,
+        "F": 156,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "microsoft/vscode -> actions/cache": {
+        "n": 387,
+        "R": 377,
+        "B": 385,
+        "C": 385,
+        "F": 385,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "microsoft/vscode -> actions/checkout": {
+        "n": 387,
+        "R": 211,
+        "B": 320,
+        "C": 321,
+        "F": 321,
+        "gain": 1,
+        "keys": 1,
+        "src": [
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/checkout"
+        ],
+        "macro": 0.002583979328165375
+      },
+      "microsoft/vscode -> actions/setup-node": {
+        "n": 774,
+        "R": 549,
+        "B": 684,
+        "C": 687,
+        "F": 687,
+        "gain": 3,
+        "keys": 3,
+        "src": [
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/setup-node"
+        ],
+        "macro": 0.003875968992248062
+      },
+      "microsoft/vscode -> actions/upload-artifact": {
+        "n": 774,
+        "R": 571,
+        "B": 699,
+        "C": 700,
+        "F": 700,
+        "gain": 1,
+        "keys": 1,
+        "src": [
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/upload-artifact"
+        ],
+        "macro": 0.0012919896640826874
+      }
+    }
+  },
+  "overlay": {
+    "plans": 1507,
+    "all": {
+      "n": 8602,
+      "R": 5349,
+      "B": 7466,
+      "C": 7496,
+      "F": 7496,
+      "gain": 30,
+      "keys": 16,
+      "src": [
+        "actions/cache",
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "microsoft/vscode"
+      ],
+      "dst": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "microsoft/vscode"
+      ],
+      "macro": 0.0034232307565298862
+    },
+    "novel": {
+      "n": 5241,
+      "R": 3349,
+      "B": 4753,
+      "C": 4772,
+      "F": 4772,
+      "gain": 19,
+      "keys": 11,
+      "src": [
+        "actions/cache",
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "microsoft/vscode"
+      ],
+      "dst": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact"
+      ],
+      "macro": 0.0036690813208466243
+    },
+    "owners": {
+      "n": 4317,
+      "R": 3069,
+      "B": 4018,
+      "C": 4025,
+      "F": 4025,
+      "gain": 7,
+      "keys": 6,
+      "src": [
+        "actions/cache",
+        "microsoft/vscode"
+      ],
+      "dst": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact",
+        "microsoft/vscode"
+      ],
+      "macro": 0.001391687747431005
+    },
+    "both": {
+      "n": 3013,
+      "R": 2216,
+      "B": 2898,
+      "C": 2902,
+      "F": 2902,
+      "gain": 4,
+      "keys": 4,
+      "src": [
+        "microsoft/vscode"
+      ],
+      "dst": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/upload-artifact"
+      ],
+      "macro": 0.0007440476190476191
+    },
+    "omit": {
+      "actions/cache": {
+        "n": 5850,
+        "R": 3402,
+        "B": 4991,
+        "C": 5008,
+        "F": 5008,
+        "gain": 17,
+        "keys": 11,
+        "src": [
+          "actions/checkout",
+          "actions/setup-node",
+          "actions/upload-artifact",
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/checkout",
+          "actions/setup-node",
+          "actions/upload-artifact"
+        ],
+        "macro": 0.002526000390735888
+      },
+      "actions/checkout": {
+        "n": 5815,
+        "R": 3993,
+        "B": 5242,
+        "C": 5259,
+        "F": 5259,
+        "gain": 17,
+        "keys": 13,
+        "src": [
+          "actions/cache",
+          "actions/setup-node",
+          "actions/upload-artifact",
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/setup-node",
+          "actions/upload-artifact",
+          "microsoft/vscode"
+        ],
+        "macro": 0.0027589020820205997
+      },
+      "actions/setup-node": {
+        "n": 4955,
+        "R": 3275,
+        "B": 4381,
+        "C": 4395,
+        "F": 4395,
+        "gain": 14,
+        "keys": 9,
+        "src": [
+          "actions/cache",
+          "actions/checkout",
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/checkout",
+          "actions/upload-artifact",
+          "microsoft/vscode"
+        ],
+        "macro": 0.0032016852813091033
+      },
+      "actions/upload-artifact": {
+        "n": 4901,
+        "R": 3097,
+        "B": 4336,
+        "C": 4355,
+        "F": 4355,
+        "gain": 19,
+        "keys": 12,
+        "src": [
+          "actions/cache",
+          "actions/checkout",
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/checkout",
+          "actions/setup-node",
+          "microsoft/vscode"
+        ],
+        "macro": 0.0038519732659880327
+      },
+      "microsoft/vscode": {
+        "n": 4285,
+        "R": 2280,
+        "B": 3448,
+        "C": 3471,
+        "F": 3471,
+        "gain": 23,
+        "keys": 14,
+        "src": [
+          "actions/cache",
+          "actions/checkout",
+          "actions/setup-node",
+          "actions/upload-artifact"
+        ],
+        "dst": [
+          "actions/checkout",
+          "actions/setup-node",
+          "actions/upload-artifact"
+        ],
+        "macro": 0.004777592762595807
+      }
+    },
+    "pairs": {
+      "actions/cache -> actions/checkout": {
+        "n": 249,
+        "R": 39,
+        "B": 167,
+        "C": 172,
+        "F": 172,
+        "gain": 5,
+        "keys": 5,
+        "src": [
+          "actions/cache"
+        ],
+        "dst": [
+          "actions/checkout"
+        ],
+        "macro": 0.020080321285140562
+      },
+      "actions/cache -> actions/setup-node": {
+        "n": 498,
+        "R": 234,
+        "B": 416,
+        "C": 421,
+        "F": 421,
+        "gain": 5,
+        "keys": 5,
+        "src": [
+          "actions/cache"
+        ],
+        "dst": [
+          "actions/setup-node"
+        ],
+        "macro": 0.010040160642570281
+      },
+      "actions/cache -> actions/upload-artifact": {
+        "n": 498,
+        "R": 286,
+        "B": 393,
+        "C": 395,
+        "F": 395,
+        "gain": 2,
+        "keys": 2,
+        "src": [
+          "actions/cache"
+        ],
+        "dst": [
+          "actions/upload-artifact"
+        ],
+        "macro": 0.004016064257028112
+      },
+      "actions/cache -> microsoft/vscode": {
+        "n": 249,
+        "R": 192,
+        "B": 244,
+        "C": 245,
+        "F": 245,
+        "gain": 1,
+        "keys": 1,
+        "src": [
+          "actions/cache"
+        ],
+        "dst": [
+          "microsoft/vscode"
+        ],
+        "macro": 0.004016064257028112
+      },
+      "actions/checkout -> actions/cache": {
+        "n": 256,
+        "R": 243,
+        "B": 255,
+        "C": 255,
+        "F": 255,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/checkout -> actions/setup-node": {
+        "n": 512,
+        "R": 230,
+        "B": 406,
+        "C": 409,
+        "F": 409,
+        "gain": 3,
+        "keys": 3,
+        "src": [
+          "actions/checkout"
+        ],
+        "dst": [
+          "actions/setup-node"
+        ],
+        "macro": 0.005859375
+      },
+      "actions/checkout -> actions/upload-artifact": {
+        "n": 512,
+        "R": 289,
+        "B": 400,
+        "C": 403,
+        "F": 403,
+        "gain": 3,
+        "keys": 3,
+        "src": [
+          "actions/checkout"
+        ],
+        "dst": [
+          "actions/upload-artifact"
+        ],
+        "macro": 0.005859375
+      },
+      "actions/checkout -> microsoft/vscode": {
+        "n": 256,
+        "R": 190,
+        "B": 249,
+        "C": 249,
+        "F": 249,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/setup-node -> actions/cache": {
+        "n": 211,
+        "R": 197,
+        "B": 211,
+        "C": 211,
+        "F": 211,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/setup-node -> actions/checkout": {
+        "n": 211,
+        "R": 35,
+        "B": 121,
+        "C": 121,
+        "F": 121,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/setup-node -> actions/upload-artifact": {
+        "n": 422,
+        "R": 240,
+        "B": 332,
+        "C": 335,
+        "F": 335,
+        "gain": 3,
+        "keys": 3,
+        "src": [
+          "actions/setup-node"
+        ],
+        "dst": [
+          "actions/upload-artifact"
+        ],
+        "macro": 0.0071090047393364926
+      },
+      "actions/setup-node -> microsoft/vscode": {
+        "n": 211,
+        "R": 153,
+        "B": 206,
+        "C": 206,
+        "F": 206,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/upload-artifact -> actions/cache": {
+        "n": 229,
+        "R": 216,
+        "B": 229,
+        "C": 229,
+        "F": 229,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/upload-artifact -> actions/checkout": {
+        "n": 229,
+        "R": 44,
+        "B": 145,
+        "C": 145,
+        "F": 145,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "actions/upload-artifact -> actions/setup-node": {
+        "n": 458,
+        "R": 227,
+        "B": 373,
+        "C": 375,
+        "F": 375,
+        "gain": 2,
+        "keys": 2,
+        "src": [
+          "actions/upload-artifact"
+        ],
+        "dst": [
+          "actions/setup-node"
+        ],
+        "macro": 0.004366812227074236
+      },
+      "actions/upload-artifact -> microsoft/vscode": {
+        "n": 229,
+        "R": 181,
+        "B": 226,
+        "C": 226,
+        "F": 226,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "microsoft/vscode -> actions/cache": {
+        "n": 562,
+        "R": 540,
+        "B": 560,
+        "C": 560,
+        "F": 560,
+        "gain": 0,
+        "keys": 0,
+        "src": [],
+        "dst": [],
+        "macro": 0
+      },
+      "microsoft/vscode -> actions/checkout": {
+        "n": 562,
+        "R": 286,
+        "B": 481,
+        "C": 483,
+        "F": 483,
+        "gain": 2,
+        "keys": 2,
+        "src": [
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/checkout"
+        ],
+        "macro": 0.0035587188612099642
+      },
+      "microsoft/vscode -> actions/setup-node": {
+        "n": 1124,
+        "R": 758,
+        "B": 1020,
+        "C": 1023,
+        "F": 1023,
+        "gain": 3,
+        "keys": 3,
+        "src": [
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/setup-node"
+        ],
+        "macro": 0.0026690391459074734
+      },
+      "microsoft/vscode -> actions/upload-artifact": {
+        "n": 1124,
+        "R": 769,
+        "B": 1032,
+        "C": 1033,
+        "F": 1033,
+        "gain": 1,
+        "keys": 1,
+        "src": [
+          "microsoft/vscode"
+        ],
+        "dst": [
+          "actions/upload-artifact"
+        ],
+        "macro": 0.0008896797153024911
+      }
+    }
+  }
+}

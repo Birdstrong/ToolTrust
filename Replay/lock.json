@@ -1,0 +1,11 @@
+{
+ "confirm.py": "566db829f1b7a7bb1f73f876dbf3395d942a581834bab2f0fc07a56dc70d051c",
+ "protocol.md": "636c1bcddc13d8d23150b0f8c92d3d1c1557b40dbf8e8a405b78ec841af6492c",
+ "collect.py": "a60bd60aa84aed44cfa4f02489d8ef5d44498b9ce0533a4c4de418e24f418c61",
+ "held.py": "184ff775b745a2b0fa947f5fd3a0856195dc4ae309ce14ae2ffa576ddad1bf91",
+ "multi.py": "25085a52d981d977d18d247bad1a5bc6f3aa40c85150cfbaf961736a0c6571cf",
+ "fresh.json": "b51826254feff8e1e329cddad2a311bca9295cc870dc25f80b4af027f6b3a77a",
+ "crossref.json": "31ec2bb6c9df0b7a44bed603058e4ec10e05f011a1229806a6b3d68f2f21c40d",
+ "block.json": "2a77c2394d8ad69a093580de8b5996cc4b788117fe4dade5911cf4512bfe37f9",
+ "proposals.jsonl": "dfbaaa0f8d768e822a81d55ead54eb3de80b4d7037beaec8d00bea073a5f3f5a"
+}

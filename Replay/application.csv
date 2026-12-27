@@ -1,0 +1,12 @@
+study,policy,positive,negative_or_empty,wrong,held,reads
+paired,proposal,18,0,21,9,0
+paired,fixed,28,1,0,19,28
+paired,verify,18,0,0,30,28
+paired,repair,34,4,0,10,28
+paired,bounds,34,4,0,10,28
+paired,full,35,4,0,9,96
+paired,direct,34,4,0,10,28
+six,fixed,0,68,0,22,52
+six,target,6,68,0,16,50
+six,edge,16,70,0,4,46
+six,full,20,70,0,0,540
