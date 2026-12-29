@@ -55,7 +55,7 @@ box(661,179,143,81,'#8a8d90');doc(615,184,61,78)
 text(741,222,'B   External\n(> 1/3 size)',17,True,w)
 text(221,336,'Read disputed file 2: 1,696 B',17)
 box(48,389,350,26,pink,3);box(48,445,350,26,pink,3)
-for j,row in enumerate([['Quality','Bytes','Effect','Keep?'],['1','2,042','AB','No'],['5','1,696','AA','Yes'],['9','1,662','AA','No']]):
+for j,row in enumerate([['Quality','Bytes','Effect','Match?'],['1','2,042','AB','No'],['5','1,696','AA','Yes'],['9','1,662','AA','No']]):
  for i,v in enumerate(row):text([84,167,260,349][i],[370,402,430,458][j],v,15.5,j==0 or v=='AA')
 for y in [385,415,444,472]:ln(48,y,398,y,'#9a9ca0',.8)
 poly([(85,483),(361,483),(268,541),(178,541)],pink)
@@ -64,7 +64,7 @@ for x,y,r in [(207,510,23),(245,520,18)]:
  ell(x,y,r*.75,r*.75,pink)
 arrow(223,542,223,565);ln(325,508,416,508);ln(416,508,416,336);arrow(416,336,390,336);text(358,529,'If split,',15);text(358,548,'read again',15)
 for x in [168,230]:doc(x,569,49,49,t,'A')
-text(224,633,'One effect: both inline',17)
+text(224,633,'File 1 retains all three levels',17)
 for x,s,c in [(475,'A',t),(536,'B','#f4c6c8'),(692,'A',t),(753,'A',t)]:doc(x,330,52,55,c,s)
 arrow(614,360,667,360);text(532,402,'Proposal',16);text(749,402,'Shared action',16)
 poly([(506,432),(529,422),(552,432),(549,455),(529,474),(509,455)],d)
@@ -78,7 +78,7 @@ ell(487.5,575,55,16,t,w);ell(517,612,32,32,t,w)
 ln(510,612,516,618,w);ln(516,618,525,607,w)
 ell(718,602,51,51,red)
 for x in [712,724]:ln(x,593,x,611,w,4)
-for x,v,z in [(540,'Current','Store AA'),(761,'Stale','Hold')]:
+for x,v,z in [(540,'Current','Store AA'),(761,'Stale','Defer')]:
  text(x,587,v,16,False,l='left');text(x,608,z,17,l='left')
 ln(29,648,867,648,g,.9)
 text(448,666,'Defer if evidence runs out, no common action exists or permission is missing.',16)

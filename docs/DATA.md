@@ -1,5 +1,7 @@
 # Data provenance and acquisition
 
+The latest cross-application experiment uses the [Study71 source and version guide](../Study71/README.md). [Study69](../Study69/README.md), [Study69B](../Study69B/README.md) and [Study70](../Study70/README.md) document the weighted, resolver and destination studies.
+
 The offline command uses the files in this checkout. Re-downloading a mutable search index may change the cohort. Use the files below for the original estimands. Use new directories and record new hashes for additional runs. No licensed paper PDFs, raw account records or privately collected prompts are included.
 
 ## 1. Article screening and cross-session imports

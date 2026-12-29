@@ -24,6 +24,28 @@ def run_all():
     run('Study56/check.py')
     run('analyse57.py')
     if args.sessions_only:return
+    for script in ('audit.py','diagnose.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study59'/script)],check=True)
+    for script in ('audit60.py','coupled.py','figures60.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study60'/script)],check=True)
+    for script in ('audit61.py','figures61.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study61'/script)],check=True)
+    subprocess.run([sys.executable,'-B',str(root/'Study63'/'audit63.py')],check=True)
+    subprocess.run([sys.executable,'-B',str(root/'Study64'/'audit64.py')],check=True)
+    subprocess.run([sys.executable,'-B',str(root/'Study65'/'audit65.py')],check=True)
+    subprocess.run([sys.executable,'-B',str(root/'Study66'/'audit66.py')],check=True)
+    subprocess.run([sys.executable,'-B',str(root/'Study65'/'figures65.py')],check=True)
+    for script in ('audit67.py','figures67.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study67'/script)],check=True)
+    for script in ('audit68.py','clusters68.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study68'/script)],check=True)
+    subprocess.run([sys.executable,'-B',str(root/'Study69'/'audit69.py')],check=True)
+    for script in ('pairs69.py','audit.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study69B'/script)],check=True)
+    for script in ('verify70.py','tables70.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study70'/script)],check=True)
+    for script in ('audit71.py','diagnose71.py','bounds71.py','risk71.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study71'/script)],check=True)
     run('Supplement/confirmation/compare.py')
     run('Supplement/check.py')
     run('Replay/run_placement.py')
@@ -78,3 +100,5 @@ with tempfile.TemporaryDirectory(prefix='tt_replay_') as tmp:
         if p.is_file() and p.suffix in {'.py','.csv','.md','.json'}:shutil.copyfile(p,work/p.name)
     run_all()
 print('PASS')
+
+

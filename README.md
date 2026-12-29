@@ -1,12 +1,37 @@
 # ToolTrust
 
-**When Can an Agent Reuse a Decision as Tools Evolve?**
+**Verifying What and Where Agents Write After Tool Updates**
+
+[Current table and figure index](docs/STUDIES.md) · [Study 71 replication](Study71/README.md)
+
+For a focused, network-free verification run `python -B Study71/audit71.py` followed by `python -B Study71/diagnose71.py`. The full command below regenerates the joint checks and plots. The 624 model proposals are repeated measures on 208 windows. Report held outcomes separately from incorrect writes.
+
+[Study70 | When the same project is no longer the intended project](Study70/README.md)
+
+[Study69B | Cross-version project resolution, two relay endpoints and paired target errors](Study69B/README.md)
+
+[Study69 | Weighted verification, certificates and capped SQLite writes](Study69/README.md)
+
+[Study68 | Hybrid source access, target gates and a second dependency upgrade](Study68/README.md)
+
+[Study67 | Cross-session reports, independent nominations and database audit](Study67/README.md)
+
+[Study66 | Git review histories, exact costs, model targets and safe writes](Study66/README.md)
+
+[Study65 — sparse exact cover, stronger controls and destination choices](Study65/README.md)
+
+
+## Decision scope
 
 [中文复现指南](docs/REPRODUCE_CN.md) · [Data and download links](docs/DATA.md) · [Application and service runs](docs/SERVICES.md) · [Study map](docs/STUDIES.md)
 
 A saved instruction can outlive the arguments that once expressed it. ToolTrust tracks which claims remain current (C1), asks whether the surviving configurations agree on an effect and admit a common call (C2), and identifies the conditions a service must enforce at commit (C3).
 
 This repository contains the replication code and derived data for the paper. It supports both **rerunning decision policies** and **checking archived service outcomes**. A check of recorded outcomes does not launch the original service. See the [study map](docs/STUDIES.md) for the distinction.
+
+**[Study 59](Study59/README.md)** adds 96 two-project histories, three local models, a matched engineering baseline and conditional Git writes. The original Study56 results are retained.
+
+**[Study 60](Study60/README.md)** adds paired target-selection outcomes, all nine schedules, a scripted confirmation intervention and a coupled-rule diagnostic. The current cross-system comparison reuses its 288 proposals.
 
 ## Quick start
 
@@ -48,3 +73,13 @@ The history-level 95% bootstrap interval for the targeted gain is 4.03–7.36 pe
 PaperMind is a literature management system developed by the authors. These controlled studies used real bibliographic metadata, scripted projects and isolated services. Model output classes, article years, ordinal receipt contents and anonymous event IDs are sufficient for the included comparisons. No user credentials, weights, original model transcripts, full-text papers or service database files are required for the offline checks. The underlying application, gated model files and external datasets have separate terms.
 
 The code and records correspond to a research manuscript. No publication DOI or archival DOI is claimed. Refer to the commit hash you ran, the interpreter, dependency versions, command, and any modified inputs when reporting results. See [data sources](docs/DATA.md) for upstream attribution and redistribution boundaries.
+
+[Study61 — Matched reuse controls and minimum page verification](Study61/README.md) includes locked batches, reproducible audits, the local service rerun and figure code.
+
+## Controlled integration study
+See [Study63](Study63/README.md) for the PaperMind service replay, strong combined baseline, readback checks, costs and retail extension.
+
+## Exact plans and paired imports
+[Study64](Study64/README.md) adds a fresh-record test, early confirmation, presentation-order controls and an independent solver.
+
+

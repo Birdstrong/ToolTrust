@@ -2,7 +2,11 @@
 
 先按 [实验与表图索引](STUDIES.md) 找到要核查的结果。[数据来源](DATA.md) 列出了各数据的固定版本、链接、采样和替代字段。[服务部署](SERVICES.md) 说明了如何启动独立应用实验。
 
-## 一、只核对最新的跨会话实验
+## 先核对新版的跨系统结果
+
+从仓库根目录依次运行 python -B Study71/audit71.py、python -B Study71/diagnose71.py 和 python -B Study71/bounds71.py。结果在 output/71。离线复算使用已归档的回复和数据库终态。重新执行真实命令请参照 Study71/README.md。以下保留早期实验入口。
+
+## 一、核对历史跨会话实验
 
 ```powershell
 git clone https://github.com/Birdstrong/ToolTrust.git
