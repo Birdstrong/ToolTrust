@@ -70,6 +70,8 @@ def run_all():
     print('Earlier session replay totals and transaction guard verified',flush=True)
     for script in ('cross.py','risk72.py'):
         subprocess.run([sys.executable,'-B',str(root/'Study72'/script)],check=True)
+    for script in ('check73.py','figures73.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study73'/script)],check=True)
     if args.rerun_joint:
         (work/'joint.csv').unlink()
         run('joint.py')

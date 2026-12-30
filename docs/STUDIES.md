@@ -8,11 +8,12 @@ Use python reproduce.py --rerun-joint from a clean checkout. Archived studies re
 |---|---|---|
 | Figs. 1 and 2 | Illustrations in the manuscript | No estimated quantities. Fig. 2 includes a worked cover. |
 | Table 1 | Study67, Study68 and Study70/tables70.py | output/70/upgrade.csv, separate first-session histories from reports after the upgrade |
-| Fig. 3 and Table 2 | Study60, Study61 and Study67/figures67.py | output/61/reuse.csv, output/figures/reuse67.pdf. Trial denominators differ by grant schedule. |
-| Table 3 and Fig. 4 | Study61, Study63 through Study65, Study67/figures67.py | output/65/caps.csv and output/figures/budget67.pdf. Weighted extension in Study69. |
-| Table 4 | Study69B and Study70/tables70.py | output/70/collision.csv. Direct ID initiation differs from veto rights. |
+| Fig. 3 and Table 2 | Study60, Study61 and Study73/figures73.py | output/61/reuse.csv, output/figures/reuse73.pdf. Trial denominators differ by grant schedule. |
+| Table 3 and Fig. 4 | Study61, Study63 through Study65, Study73/figures73.py | output/65/caps.csv and output/figures/budget73.pdf. Weighted extension in Study69. |
+| Table 4 | Study69B and Study70/tables70.py | output/70/collision.csv and output/69B/writes.csv (collision, replay, 2.13.7, unrevoked). Direct ID initiation differs from veto rights. |
 | Table 5 and Fig. 5 | Study60, Study68, Study70 and Study72/risk72.py | output/60/format_by_model.csv, output/70/gates.csv, output/71/summary.csv and output/figures/risk72.pdf. Table 5D uses Replay/commit.csv |
 | Table 6 | Study71/audit71.py and Study72/cross.py | output/71/summary.csv (model_all, revoked=0) and output/72/cross.csv (repair, original). See Study66 for the earlier Git transfer study. |
+| Supplement 63 and Section 5.5 | Study73/check73.py | output/73/bootstrap.csv and output/73/loo.csv. Uses paired Study 72 explicit replacement and original card order. |
 | Supplement 62 | Study72/cross.py | Queue/readback cross-checks on inherited and repaired commands, with paired presentation changes. |
 | Supplement 58–61 | Study69, Study69B, Study70 and Study71 | Weighted verification, resolver update, changed intent, independent CLI and response-order checks |
 | Supplementary placement interaction | Replay/components.py | Eight controlled component combinations |
