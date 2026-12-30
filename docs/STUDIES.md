@@ -11,8 +11,9 @@ Use python reproduce.py --rerun-joint from a clean checkout. Archived studies re
 | Fig. 3 and Table 2 | Study60, Study61 and Study67/figures67.py | output/61/reuse.csv, output/figures/reuse67.pdf. Trial denominators differ by grant schedule. |
 | Table 3 and Fig. 4 | Study61, Study63 through Study65, Study67/figures67.py | output/65/caps.csv and output/figures/budget67.pdf. Weighted extension in Study69. |
 | Table 4 | Study69B and Study70/tables70.py | output/70/collision.csv. Direct ID initiation differs from veto rights. |
-| Table 5 and Fig. 5 | Study60, Study68, Study70 and Study71/risk71.py | output/60/format_by_model.csv, output/70/gates.csv, output/71/summary.csv and output/figures/risk71.pdf |
-| Table 6 | Study66 | Git review transfer. The position of the review queue matters. |
+| Table 5 and Fig. 5 | Study60, Study68, Study70 and Study72/risk72.py | output/60/format_by_model.csv, output/70/gates.csv, output/71/summary.csv and output/figures/risk72.pdf. Table 5D uses Replay/commit.csv |
+| Table 6 | Study71/audit71.py and Study72/cross.py | output/71/summary.csv (model_all, revoked=0) and output/72/cross.csv (repair, original). See Study66 for the earlier Git transfer study. |
+| Supplement 62 | Study72/cross.py | Queue/readback cross-checks on inherited and repaired commands, with paired presentation changes. |
 | Supplement 58–61 | Study69, Study69B, Study70 and Study71 | Weighted verification, resolver update, changed intent, independent CLI and response-order checks |
 | Supplementary placement interaction | Replay/components.py | Eight controlled component combinations |
 | Conditional commits | kubernetes, Study59 and Study66 | Native readback and isolated controls. See the service guide. |

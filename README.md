@@ -2,7 +2,7 @@
 
 **Verifying What and Where Agents Write After Tool Updates**
 
-[Current table and figure index](docs/STUDIES.md) · [Study 71 replication](Study71/README.md)
+[Study 72 command and order replays](Study72/README.md) · [Current table and figure index](docs/STUDIES.md) · [Study 71 replication](Study71/README.md)
 
 For a focused, network-free verification run `python -B Study71/audit71.py` followed by `python -B Study71/diagnose71.py`. The full command below regenerates the joint checks and plots. The 624 model proposals are repeated measures on 208 windows. Report held outcomes separately from incorrect writes.
 

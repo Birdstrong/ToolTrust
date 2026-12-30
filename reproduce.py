@@ -68,6 +68,8 @@ def run_all():
     for arm,n in [('direct',88),('joint',132),('cachegreedy',132)]:
         assert sum(int(r['exact']) for r in earlier if r['arm']==arm)==n
     print('Earlier session replay totals and transaction guard verified',flush=True)
+    for script in ('cross.py','risk72.py'):
+        subprocess.run([sys.executable,'-B',str(root/'Study72'/script)],check=True)
     if args.rerun_joint:
         (work/'joint.csv').unlink()
         run('joint.py')
