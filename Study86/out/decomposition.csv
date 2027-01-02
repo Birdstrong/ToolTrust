@@ -1,0 +1,11 @@
+system,term,pp,low,high
+PaperMind,coverage,6.66254,4.0259,9.96082
+PaperMind,mix,-0.06532,-4.27595,4.30374
+PaperMind,total,6.59722,3.125,10.76389
+PaperMind,reverse_coverage,6.64817,4.21941,9.46975
+PaperMind,reverse_mix,-0.05094,-3.26098,3.33307
+sqlite-utils,coverage,5.72308,3.41058,7.75178
+sqlite-utils,mix,1.00769,-0.58294,3.19523
+sqlite-utils,total,6.73077,3.20513,10.57692
+sqlite-utils,reverse_coverage,5.9484,3.38397,8.71795
+sqlite-utils,reverse_mix,0.78237,-0.50045,2.17324

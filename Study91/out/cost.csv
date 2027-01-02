@@ -1,0 +1,6 @@
+metric,median,p95
+base,20.2,37.8
+unit,21.6,39.7
+leaf,34.1,94.1
+check,6.5,10.4
+payload_bytes,121.0,151

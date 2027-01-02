@@ -1,0 +1,14 @@
+repo,tasks,relative_only,annotated_only,same
+attrs,12,1,1,10
+black,12,0,1,11
+celery,12,3,0,9
+jinja,48,5,8,35
+pillow,48,7,3,38
+pydantic,12,0,0,12
+rich,48,3,7,38
+scrapy,12,1,0,11
+setuptools,48,3,3,42
+sphinx,12,1,1,10
+tqdm,48,5,4,39
+urllib3,12,3,0,9
+werkzeug,48,7,3,38

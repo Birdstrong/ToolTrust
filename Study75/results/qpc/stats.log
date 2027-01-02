@@ -1,0 +1,9 @@
+{'group': 'git', 'phase': 'all', 'ref': 'best', 'local_us': 3592.1315000000004, 'ref_us': 12303.619, 'gain_pct': 70.80426905286973, 'lo': 58.82651967834656, 'hi': 80.086066652476, 'wins': 13, 'clusters': 13}
+{'group': 'git', 'phase': 'all', 'ref': 'cold', 'local_us': 3592.1315000000004, 'ref_us': 36837.345499999996, 'gain_pct': 90.24866897643317, 'lo': 85.20870586400989, 'hi': 93.30350405331929, 'wins': 13, 'clusters': 13}
+{'group': 'git', 'phase': 'all', 'ref': 'warm', 'local_us': 3592.1315000000004, 'ref_us': 13863.232, 'gain_pct': 74.08878752083208, 'lo': 64.02157790473223, 'hi': 81.78532182894526, 'wins': 13, 'clusters': 13}
+{'group': 'git', 'phase': 'all', 'ref': 'guard', 'local_us': 3592.1315000000004, 'ref_us': 13044.288, 'gain_pct': 72.46203472355103, 'lo': 60.360708227994394, 'hi': 81.007089639414, 'wins': 13, 'clusters': 13}
+{'group': 'lit', 'phase': 'all', 'ref': 'best', 'local_us': 742.905, 'ref_us': 806.8545000000001, 'gain_pct': 7.925778439607156, 'lo': 5.3834173088231125, 'hi': 10.202709760353502, 'wins': 27, 'clusters': 30}
+{'group': 'lit', 'phase': 'all', 'ref': 'cold', 'local_us': 742.905, 'ref_us': 1794.3970000000002, 'gain_pct': 58.59862672530104, 'lo': 56.64435302916979, 'hi': 60.46922196147555, 'wins': 30, 'clusters': 30}
+{'group': 'lit', 'phase': 'all', 'ref': 'warm', 'local_us': 742.905, 'ref_us': 869.9780000000001, 'gain_pct': 14.606461312814812, 'lo': 11.94374924698839, 'hi': 16.94859575282297, 'wins': 29, 'clusters': 30}
+{'group': 'lit', 'phase': 'all', 'ref': 'guard', 'local_us': 742.905, 'ref_us': 828.8959999999998, 'gain_pct': 10.374160328919412, 'lo': 7.369518659665697, 'hi': 13.349508691018407, 'wins': 29, 'clusters': 30}
+Timing criterion (subject to independent answer validation): True

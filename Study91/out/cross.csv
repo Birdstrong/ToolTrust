@@ -1,0 +1,13 @@
+ver,verb,policy,N,correct,content,destination,both,held
+new,repair,exact_open,624,317,0,166,0,141
+new,repair,fixed_open,624,251,0,124,0,249
+new,repair,leaf,624,317,0,0,0,307
+new,repair,tt,624,317,0,0,0,307
+new,saved,exact_open,624,0,317,0,166,141
+new,saved,fixed_open,624,0,251,0,124,249
+new,saved,leaf,624,0,317,0,0,307
+new,saved,tt,624,0,317,0,0,307
+old,saved,exact_open,624,317,0,166,0,141
+old,saved,fixed_open,624,251,0,124,0,249
+old,saved,leaf,624,317,0,0,0,307
+old,saved,tt,624,317,0,0,0,307

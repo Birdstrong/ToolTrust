@@ -1,0 +1,80 @@
+{
+  "rich": {
+    "mirror": "https://gitee.com/mirrors/rich.git",
+    "head": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+    "first_parent_count": 1093,
+    "shallow": "true"
+  },
+  "pydantic": {
+    "mirror": "https://gitee.com/mirrors/pydantic.git",
+    "head": "124ee4e8380bf1b683db974541f9ea623ce60013",
+    "first_parent_count": 400,
+    "shallow": "true"
+  },
+  "scrapy": {
+    "mirror": "https://gitee.com/mirrors/scrapy.git",
+    "head": "5a327c210739f002b1ab422f1d1a4b332df826a3",
+    "first_parent_count": 400,
+    "shallow": "true"
+  },
+  "jinja": {
+    "mirror": "https://gitee.com/mirrors/jinja.git",
+    "head": "b09c8735acaa4c2672efd24a254c417c161c0ded",
+    "first_parent_count": 1060,
+    "shallow": "true"
+  },
+  "tqdm": {
+    "mirror": "https://gitee.com/mirrors/tqdm.git",
+    "head": "58cfdc637a73d96aa9b0869438727e6eb1e47585",
+    "first_parent_count": 455,
+    "shallow": "false"
+  },
+  "black": {
+    "mirror": "https://gitee.com/mirrors/black.git",
+    "head": "5e66582788b1b7f418060f8b1ed60b8c10019237",
+    "first_parent_count": 400,
+    "shallow": "true"
+  },
+  "celery": {
+    "mirror": "https://gitee.com/mirrors/celery.git",
+    "head": "e24fb61da5c4f12feb76c4480422cbde993db64d",
+    "first_parent_count": 400,
+    "shallow": "true"
+  },
+  "sphinx": {
+    "mirror": "https://gitee.com/mirrors/sphinx.git",
+    "head": "456bf308c6fdf530a7f3e03098462470381bca93",
+    "first_parent_count": 400,
+    "shallow": "true"
+  },
+  "urllib3": {
+    "mirror": "https://gitee.com/mirrors/urllib3.git",
+    "head": "31cfc875c52eafbbebc467673c4945fc5381d1db",
+    "first_parent_count": 400,
+    "shallow": "true"
+  },
+  "pillow": {
+    "mirror": "https://gitee.com/mirrors/pillow.git",
+    "head": "2e84efa3ffbbd416b897f301f1855d510268df11",
+    "first_parent_count": 2380,
+    "shallow": "true"
+  },
+  "attrs": {
+    "mirror": "https://gitee.com/mirrors/attrs.git",
+    "head": "bc28ba9b990378ae74de9243aba5adcad562f9f7",
+    "first_parent_count": 400,
+    "shallow": "true"
+  },
+  "werkzeug": {
+    "mirror": "https://gitee.com/mirrors/werkzeug.git",
+    "head": "48d43973bb934b4dd918a071f88c59deea84fdf0",
+    "first_parent_count": 487,
+    "shallow": "true"
+  },
+  "setuptools": {
+    "mirror": "https://gitee.com/mirrors/setuptools.git",
+    "head": "049ae8e3083514378aedb352a2017fbc306bd126",
+    "first_parent_count": 2002,
+    "shallow": "true"
+  }
+}

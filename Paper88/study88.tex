@@ -1,0 +1,72 @@
+\clearpage
+\section{Paired comparisons for Figure 6 and Table 6C}\label{sec:paired88}
+\subsection{What changes when more proposals fit?}
+Each row uses the same 208 windows in 13 repositories. Within a window, two requests continue the original review and one switches to the follow-up. The two planners receive identical proposals and saved exclusions. Both run without a destination check. The first visits pages by commit. The second uses a minimum-cost plan. Each method gets 512 bytes per request with the manifest cached.
+
+\begin{center}
+\textbf{Outcomes by content plan and change per 100 requests}\\[5pt]
+\small\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+&&&\multicolumn{2}{c}{Right / wrong / held}&\multicolumn{2}{c}{Change in percentage points}\\
+Model&Reply&Size&Commit&Exact&Right [95\% CI]&Wrong [95\% CI]\\\midrule
+Qwen3-4B&Letter&2&245/102/277&328/120/176&13.30 [7.53, 19.07]&2.88 [1.28, 4.65]\\
+&&4&220/61/343&282/82/260&9.94 [5.77, 14.10]&3.37 [1.44, 5.45]\\
+&&8&216/136/272&281/166/177&10.42 [6.09, 14.90]&4.81 [2.40, 7.21]\\
+&JSON&2&189/186/249&249/234/141&9.62 [5.29, 13.94]&7.69 [4.33, 11.54]\\
+&&4&111/114/399&143/142/339&5.13 [2.88, 7.69]&4.49 [1.60, 8.01]\\
+&&8&100/162/362&132/199/293&5.13 [3.04, 7.05]&5.93 [2.08, 10.42]\\
+\midrule
+Qwen3-8B&Letter&2&245/130/249&323/160/141&12.50 [7.05, 18.11]&4.81 [2.40, 7.53]\\
+&&4&266/109/249&340/143/141&11.86 [6.89, 16.99]&5.45 [2.88, 8.17]\\
+&&8&245/130/249&322/161/141&12.34 [7.05, 17.95]&4.97 [2.72, 7.21]\\
+&JSON&2&241/130/253&320/157/147&12.66 [7.21, 18.27]&4.33 [2.24, 6.73]\\
+&&4&262/111/251&336/145/143&11.86 [6.89, 16.99]&5.45 [2.88, 8.17]\\
+&&8&235/139/250&303/178/143&10.90 [6.09, 15.71]&6.25 [3.37, 9.29]\\
+\midrule
+Gemma 3-12B&Letter&2&276/99/249&365/118/141&14.26 [8.33, 20.51]&3.04 [1.12, 5.29]\\
+&&4&286/89/249&363/120/141&12.34 [7.05, 17.63]&4.97 [2.56, 7.53]\\
+&&8&218/157/249&284/199/141&10.58 [5.93, 15.38]&6.73 [3.85, 9.78]\\
+&JSON&2&250/124/250&333/149/142&13.30 [7.53, 19.23]&4.01 [2.08, 6.25]\\
+&&4&254/100/270&328/131/165&11.86 [6.73, 17.31]&4.97 [2.72, 7.37]\\
+&&8&207/168/249&266/217/141&9.46 [5.13, 14.10]&7.85 [4.65, 11.22]\\
+\bottomrule\end{tabular}
+\end{center}
+Each triplet sums to 624. Within every row the exact plan preserved every earlier write. An additional write was either correct or misdirected. The sum of the two changes therefore equals the increase in coverage before rounding. The complement of coverage gives the fraction held. The file \texttt{pairs.csv} also gives intervals for coverage and reports the error fraction among issued writes.
+
+For each contrast, we counted paired changes within each repository. We drew 13 repositories with replacement 20,000 times, keeping all 48 requests from each sampled repository together. We used the same draws as the original code review analysis (seed 71091, archived repository order). Endpoints are the 500th and 19,500th ordered estimates. Intervals are pointwise. The 18 rows share repositories, prompts and windows.
+
+Figure~6c instead compares fresh proposals at the same menu positions. The two name changes happen together. The model sees the saved name and the visible labels, including the suffix \emph{(continued)}. That suffix is a cue, with no authenticated mapping to the earlier queue. The replay host has the saved queue identity and the scripted switch instruction. The evaluator checks the destination against the request scenario and computes the report from the underlying change counts. A successful veto under these conditions measures the benefit of having the correct mapping.
+
+\clearpage
+\subsection{Does reuse still help if the manifest consumes the budget?}
+Table~6C uses the original proposals, with a verified destination and a repaired command. We compared the same exact planner with and without historical exclusions. The latter must verify every record. The other three rows in Table~6C retain the same exclusions and differ in how they select pages.
+
+We rebuilt page memberships and prices for all 208 windows, checked the exact plans against their dual certificates and compared the reconstructed selections with the original change counts. Every plan price matched the archived ledger. The manifest contains the indices and posted prices of nonempty pages for both orders. It is identical across policies for a given window.
+
+\begin{center}\small
+\textbf{Correct writes out of 624 under a shared 512-byte cap}\\[5pt]
+\setlength{\tabcolsep}{4.6pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Charge & $b$ & No flags & Leaf & Best of four & C2 & Gain & Gain in pp [95\% CI]\\\midrule
+Cached&0&215&317&317&317&102&16.35 [11.86, 21.15]\\
+&16&207&311&311&311&104&16.67 [12.34, 20.99]\\
+&64&180&277&277&277&97&15.54 [12.34, 18.91]\\
+\midrule
+One third&0&154&240&240&240&86&13.78 [9.62, 18.75]\\
+&16&151&232&232&232&81&12.98 [8.49, 18.27]\\
+&64&120&209&209&209&89&14.26 [8.33, 21.96]\\
+\midrule
+Full&0&88&131&131&131&43&6.89 [3.53, 10.58]\\
+&16&82&117&117&117&35&5.61 [2.56, 9.78]\\
+&64&64&100&100&100&36&5.77 [2.40, 10.26]\\
+\midrule
+One tenth&0&198&285&285&285&87&13.94 [10.90, 16.99]\\
+&16&184&280&280&280&96&15.38 [12.02, 18.75]\\
+&64&160&258&258&258&98&15.71 [11.22, 21.15]\\
+\bottomrule\end{tabular}
+\end{center}
+Charge gives the fraction of the manifest assigned to the request. The extra cost $b$ is a hypothetical byte charge for target verification. The common target check vetoed 207 requests. We applied the adjusted cap to the other 417. All affordable requests had succeeded in the original replay, and the higher charges can only remove writes. We therefore repriced the archived executions without running the models again.
+
+Gain counts the extra completions from retaining valid exclusions under the same exact planner. We used the paired repository draws described above. No request succeeded without saved exclusions and failed with them. The three planners with exclusions admitted identical requests in each setting. This comparison isolates the value of reusing exclusions. It does not measure network latency, the cost of maintaining a trusted identity link or the relative speed of the planners.

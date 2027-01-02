@@ -2,9 +2,33 @@
 
 **Verifying What and Where Agents Write After Tool Updates**
 
+## Revision 91 · Reproduce the paper
+
+[Six figures and six tables](docs/REVISION91.md) · [中文说明](docs/REPRODUCE_CN.md) · [Source datasets](docs/DATA.md) · [PaperMind setup](docs/SERVICES.md)
+
+A host can expose destination errors by changing which proposals pass content verification. This release pairs the same requests across policies, checks database states and verifies minimum-cost certificates. No account, service, network or model weights are required for the standard library checks.
+
+From a fresh checkout, use CPython 3.13 with assertions enabled.
+
+~~~bash
+python -B replicate.py check
+python -B replicate.py main
+~~~
+
+The first command verifies the file manifest. The second checks archived evidence for Studies 84–91. To run the earlier and exploratory audits too, install dependencies and run
+
+~~~bash
+python -m pip install -r requirements-replay.txt
+python -B replicate.py all
+~~~
+
+These commands run in temporary directories. A successful run ends in PASS. For retained output, use a separate checkout and the commands in the [index](docs/REVISION91.md). Replaying recorded model choices does not reproduce inference. Live services, timing and new model calls have separate requirements. Study numbers are historical identifiers. Many analyses share observations.
+
+## Earlier releases
+
 [Study 73 paired intervals and repository sensitivity](Study73/README.md)
 
-[Study 72 command and order replays](Study72/README.md) · [Current table and figure index](docs/STUDIES.md) · [Study 71 replication](Study71/README.md)
+[Study 72 command and order replays](Study72/README.md) · [Historical table and figure index](docs/STUDIES.md) · [Study 71 replication](Study71/README.md)
 
 For a focused, network-free verification run `python -B Study71/audit71.py` followed by `python -B Study71/diagnose71.py`. The full command below regenerates the joint checks and plots. The 624 model proposals are repeated measures on 208 windows. Report held outcomes separately from incorrect writes.
 
@@ -35,7 +59,7 @@ This repository contains the replication code and derived data for the paper. It
 
 **[Study 60](Study60/README.md)** adds paired target-selection outcomes, all nine schedules, a scripted confirmation intervention and a coupled-rule diagnostic. The current cross-system comparison reuses its 288 proposals.
 
-## Quick start
+## Legacy quick start (through Study 73)
 
 Use a clean checkout. Python 3.13 is the tested interpreter for the full offline run. Run without `-O`. No API key, model, Docker container or live account is required.
 

@@ -1,0 +1,13 @@
+fault,policy,held,correct,wrong,extra_rows
+changed,membership,0,837,85,0
+changed,none,0,837,85,0
+changed,same_source,0,837,85,13351
+changed,snapshot,921,1,0,13351
+intact,membership,0,922,0,0
+intact,none,0,922,0,0
+intact,same_source,0,922,0,13351
+intact,snapshot,0,922,0,13351
+omission,membership,922,0,0,0
+omission,none,0,603,319,0
+omission,same_source,0,603,319,12429
+omission,snapshot,922,0,0,13351

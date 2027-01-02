@@ -1,5 +1,23 @@
 # ToolTrust 复现说明
 
+## Revision 91
+
+请先看 [六图六表与数据来源](REVISION91.md)。在 GitHub 完整下载并解压，或用 Git 克隆，进入含 replicate.py 的根目录。用 Python 3.13，不要启用 -O。无需密钥、模型、Docker 或在线账号。
+
+~~~bash
+python -B replicate.py check
+python -B replicate.py main
+python -m pip install -r requirements-replay.txt
+python -B replicate.py all
+~~~
+
+第一行核对文件哈希。第二行用标准库复核 84–91，包括 624 条提案、360 个证书和跨版本记录。最后两行安装依赖并加跑早期主实验和扩展审计。出现 PASS 表示对应离线复算通过。脚本在临时目录执行，结束时清理。若需持久化早期输出，请在独立副本中运行 python -B reproduce.py --rerun-joint。
+
+新模型推理、真实服务启动、硬件计时分别参见 Study91/README.md 和 SERVICES.md。外部仓库可能需要访问权限。本文使用脚本请求，未发布私人账户、全文、授权令牌、生产数据库或模型权重。受控回放不代表真人用户研究。实验编号沿用原始目录，纯排版版次不对应新实验。
+
+## 早期复现入口
+
+
 先按 [实验与表图索引](STUDIES.md) 找到要核查的结果。[数据来源](DATA.md) 列出了各数据的固定版本、链接、采样和替代字段。[服务部署](SERVICES.md) 说明了如何启动独立应用实验。
 
 ## 先核对新版的跨系统结果

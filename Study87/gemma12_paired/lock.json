@@ -1,0 +1,9 @@
+{
+  "protocol": "895dbb0df8fe12078ba779e03e7aeedabc0032edefe0cf86802fe67ea4bf2841",
+  "script": "7053b9e710168cf3b446b10c9f4037c180e36384c073d7d56d84f32f99e53dc2",
+  "manifest": "f0d0de1d70d3198a113a9b4e4d0f17b23efde96e7632bf6bcbf7491582a2c505",
+  "model": "15b8fd9d8672cd4240c178c217ca781409291f34e353d2e913b29c7602ceb3ff",
+  "runner": "90a070af0fe6d65e07ebd02fbe11e2aabd76dd2cd9e9036420594236ed9df73f",
+  "alias": "gemma12",
+  "jobs": "5eea31d8a7c0f80534be30df1a367ab6919a5bfdad7c57e015ea8ec9e5156d17"
+}

@@ -1,0 +1,9 @@
+{'group': 'git', 'phase': 'all', 'ref': 'best', 'local_us': 4495.5, 'ref_us': 11982.5, 'gain_pct': 62.48278739828916, 'lo': 44.36120401337793, 'hi': 80.97598760650658, 'wins': 9, 'clusters': 13}
+{'group': 'git', 'phase': 'all', 'ref': 'cold', 'local_us': 4495.5, 'ref_us': 35005.0, 'gain_pct': 87.15754892158263, 'lo': 80.02874414745452, 'hi': 93.97568680769385, 'wins': 13, 'clusters': 13}
+{'group': 'git', 'phase': 'all', 'ref': 'warm', 'local_us': 4495.5, 'ref_us': 13722.0, 'gain_pct': 67.23874070835156, 'lo': 51.89761694616064, 'hi': 83.43681451462989, 'wins': 9, 'clusters': 13}
+{'group': 'git', 'phase': 'all', 'ref': 'guard', 'local_us': 4495.5, 'ref_us': 13262.0, 'gain_pct': 66.10239782838184, 'lo': 49.02412786230214, 'hi': 81.98389147944044, 'wins': 9, 'clusters': 13}
+{'group': 'lit', 'phase': 'all', 'ref': 'best', 'local_us': 0.0, 'ref_us': 0.0, 'gain_pct': 0, 'lo': 0, 'hi': 0, 'wins': 0, 'clusters': 30}
+{'group': 'lit', 'phase': 'all', 'ref': 'cold', 'local_us': 0.0, 'ref_us': 0.0, 'gain_pct': 0, 'lo': 0, 'hi': 0, 'wins': 0, 'clusters': 30}
+{'group': 'lit', 'phase': 'all', 'ref': 'warm', 'local_us': 0.0, 'ref_us': 0.0, 'gain_pct': 0, 'lo': 0, 'hi': 0, 'wins': 0, 'clusters': 30}
+{'group': 'lit', 'phase': 'all', 'ref': 'guard', 'local_us': 0.0, 'ref_us': 0.0, 'gain_pct': 0, 'lo': 0, 'hi': 0, 'wins': 0, 'clusters': 30}
+Timing criterion (subject to independent answer validation): False

@@ -1,8 +1,10 @@
-# Paper-to-code index
+# Historical index through Study 73
+
+[Revision 91, six figures and six tables](REVISION91.md) supersedes the figure numbers below.
 
 ## Verifying What and Where Agents Write After Tool Updates
 
-Use python reproduce.py --rerun-joint from a clean checkout. Archived studies retain their numbering. The current article uses five figures and six tables.
+Use python reproduce.py --rerun-joint from a clean checkout. Archived studies retain their numbering. This earlier version used five figures and six tables.
 
 | Article | Reproduction entry | Scope |
 |---|---|---|
